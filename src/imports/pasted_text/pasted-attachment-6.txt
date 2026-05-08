@@ -1,0 +1,111 @@
+Mofel Royale App – Navigation System Design
+1. Navigation Philosophy
+•	Luxury & Simplicity: Minimize cognitive load while emphasizing VIP and high-priority interactions. 
+•	Consistency Across Platforms: Bottom tab bar for mobile, persistent top/side navigation for web. 
+•	Sticky Access to Key Actions: Booking, VIP services, concierge chat, and account always reachable. 
+•	Progressive Disclosure: Reveal detailed content only when needed. 
+2. Global Navigation Structure
+2.1 Mobile (Primary Navigation: Bottom Tab Bar + Sticky Header)
+Tab	Icon & Label	Primary Actions / Links	Notes
+Home / Dashboard	House icon	Overview of upcoming bookings, VIP tier, loyalty points, recommendations, promotions carousel	Hero section with dynamic CTAs; sticky VIP badge in header
+Bookings & Reservations	Calendar icon	Room booking, facilities, services, date picker, availability, promotions	360°/3D room preview, VIP perks highlighted
+Services & Facilities	Concierge bell icon	Dining, nightclub, rooftop bar, pool, salon, laundry, parking, events	Tabs for each service; real-time availability updates
+Loyalty & VIP	Star / Crown icon	Tier status, points tracker, rewards, personalized recommendations	Animated progress bar, VIP-exclusive offers
+Notifications & Alerts	Bell icon	Booking updates, VIP messages, promotions	Granular user preference control (channels, frequency)
+Account & Settings (optional extra in sticky menu)	User icon	Profile, payment methods, preferences, security & privacy	MFA/Biometric management, offline sync status
+Sticky Header Elements (always visible):
+•	Logo (tap returns to Home) 
+•	VIP status indicator / tier badge 
+•	Search (rooms, services, events) 
+•	Quick access to Concierge Chat 
+2.2 Web (Primary Navigation: Top Nav Bar + Side Drawer)
+Top Navigation
+•	Logo (top-left, always returns Home) 
+•	Main links: Home | Bookings | Services | Loyalty & VIP | Notifications | Account 
+•	Search bar (top-center) 
+•	VIP badge / account menu (top-right) 
+•	Sticky CTA: “Book Now” button always visible 
+Side Drawer / Flyout (optional)
+•	Collapsible menu with icons for secondary actions (e.g., language switch, offline mode, help, promotions) 
+•	Quick shortcuts for favorite bookings or VIP services 
+3. Hierarchical Menu Structure & User Flows
+3.1 Home / Dashboard
+•	Primary Cards: 
+o	Upcoming Bookings → Tap → Booking Details → Modify / Cancel / Payment 
+o	Loyalty Progress → Tap → Reward Details → Redeem / View VIP perks 
+o	Recommended Experiences → Tap → Service / Room / Event Details → Booking CTA 
+•	User Flow Example: 
+1.	User opens app → Home 
+2.	Sees “Upcoming Stay” card → taps → views booking → confirms amenities → back to Home 
+3.	Receives push notification → opens → deep-link to booking details 
+3.2 Bookings & Reservations
+•	Room Booking Flow: 
+1.	Browse Rooms → Filter (availability, price, VIP perks) 
+2.	Select Room → View Details (images, 360° walkthrough, amenities, reviews) 
+3.	Add to Booking → Confirm Dates → Payment Options 
+4.	Booking Confirmation → Downloadable PDF & offline caching 
+•	Facilities Flow (Restaurants, Pool, Rooftop Bar, Salon): 
+1.	Tap facility → Availability / Capacity → Select slot → Confirm → Receive notification & QR code for check-in 
+3.3 Services & Facilities
+•	Tabbed layout for each facility type 
+•	Real-time availability / capacity overlays 
+•	Drag-and-drop selection for tables, pool cabanas, or parking 
+•	Post-service feedback → triggers loyalty points 
+3.4 Loyalty & VIP
+•	Tier overview → detailed badge/points breakdown 
+•	Rewards → Redeem CTA → Confirmation micro-interaction 
+•	Personalized offers based on history, VIP level, or seasonal events 
+•	Flow integrates with Booking & Services for “VIP-only” add-ons 
+3.5 Notifications & Alerts
+•	In-app toast banners, push, email, SMS 
+•	Multi-level hierarchy: 
+o	VIP messages → highest priority 
+o	Booking updates → medium priority 
+o	Promotions → lowest priority 
+•	Preference settings: 
+o	Channels: push / email / SMS 
+o	Frequency: immediate, daily, weekly 
+•	Retry mechanism ensures delivery when offline → automatic sync 
+3.6 Account & Settings
+•	Profile → Personal info, photos, loyalty ID 
+•	Security → MFA, biometric setup, suspicious activity alerts 
+•	Preferences → Language, currency, accessibility 
+•	Payment → Add / manage cards, digital wallets 
+•	Offline / sync status → manual refresh / conflict resolution 
+4. Deep Links & Contextual Navigation
+•	All notifications, promotions, or VIP messages link directly to the relevant booking, service, or dashboard card. 
+•	Guest searches (rooms/services/events) have predictive results and direct CTA links. 
+•	Offline cached content allows deep links to function without internet; updates when reconnected. 
+5. Accessibility & UX Enhancements
+•	Keyboard/tab navigation for web; voice commands supported on mobile 
+•	Screen reader-friendly labels for icons, buttons, and cards 
+•	Color contrast and touch target sizing (44px min) per WCAG 2.2 
+•	Haptic feedback for taps, booking confirmations, loyalty accruals 
+6. Navigation User Flow Diagram (Summary)
+Home → Booking → Service → Loyalty → Notifications → Account
+[Home/Dashboard]
+      │
+      ├─> [Booking & Reservations]
+      │       ├─> Room Selection → Details → Payment → Confirmation
+      │       └─> Facility Booking → Select Slot → Confirm → Feedback
+      │
+      ├─> [Services & Facilities]
+      │       └─> Tabs → Availability → Book → Confirm
+      │
+      ├─> [Loyalty & VIP]
+      │       └─> Points Tracker → Rewards → Redeem
+      │
+      ├─> [Notifications & Alerts]
+      │       └─> Open Notification → Deep Link → Action
+      │
+      └─> [Account & Settings]
+              └─> Profile → Security → Preferences → Payment
+
+7. Key Navigation Design Features
+1.	Sticky VIP & Primary CTAs: Always accessible regardless of scrolling. 
+2.	Progressive Disclosure: Keep the interface minimal, show extra details only on demand. 
+3.	Multi-Channel Notifications & Deep Links: Ensures users are always connected to relevant flows. 
+4.	Offline Functionality: Ensures cached navigation works without connectivity; auto-sync on reconnection. 
+5.	Luxury Micro-Interactions: Subtle animations reinforce hierarchy and affordance without cluttering navigation. 
+This design ensures intuitive, frictionless navigation, VIP-centric accessibility, and cross-device consistency, translating the Mofel Royale luxury experience into a polished digital interface.
+

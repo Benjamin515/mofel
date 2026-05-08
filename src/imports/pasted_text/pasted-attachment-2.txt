@@ -1,0 +1,1896 @@
+🗂️ Mofel Royale App – Unified Customer-Facing System Overview
+🗂️ Mofel Royale Customer-Facing App – Documentation Skeleton
+1. Overview & Context
+1.1 Facility Name: Mofel Royale
+1.2 Location: Mitunguu, Meru
+1.3 Purpose of App:
+•	Digital concierge for guests to explore facilities, make bookings, pay, and manage services.
+1.4 Target Users: 
+•	Local and international guests, VIP customers, event attendees 
+Placeholders / Notes:
+•	Add app vision statement 
+•	Add business objectives 
+•	Add KPIs for guest experience 
+2. Facilities & Content Catalog
+Facility	Description	Features	Pricing	Images	Policies / Rules
+Accommodation	Rooms overview	Standard, Deluxe, Executive	TBD	TBD	Check-in/out, cancellation
+Restaurant	Menu, ambiance	Table booking	TBD	TBD	Dress code, operating hours
+Nightclub	Events, music	Ticketing, VIP tables	TBD	TBD	Age limits, dress code
+Rooftop Bar	Regular & VIP	Table reservation	TBD	TBD	Bottle service, minimum spend
+Swimming Pool	Access & slots	Time-slot booking	TBD	TBD	Safety rules, age restrictions
+Laundry	Clothing items & services	Pickup/drop-off	TBD	TBD	Delivery times
+Barber/Salon	Hair & grooming services	Appointment booking	TBD	TBD	Hygiene standards
+Parking	Guest & visitor allocation	Slot tracking	TBD	TBD	Event overflow rules
+Placeholders / Notes:
+•	Include menus, service lists, event schedules 
+•	Add facility photos or diagrams 
+3. Guest Journey Map
+Stage	Guest Actions	System Touchpoints	Notes
+Discovery	Browse hotel info, facilities, gallery, policies	Homepage, Facility pages, FAQs, Map	Optional push notifications for promos
+Room Booking	Select room, dates, guest info, confirm, pay	Room pages, Booking form, Calendar, Payment interface	Include optional add-ons
+Dining/Bar	Reserve table, select VIP/regular, submit requests	Restaurant menu, Bar/Nightclub pages, Booking form	Event tickets, QR code generation
+Guest Services	Book pool slot, laundry, barber/salon	Service pages, Booking forms	Track status of service requests
+Dashboard	View bookings, modify/cancel, download receipts, give feedback	Guest dashboard, Notifications	Aggregate all bookings & services
+Notifications	Receive booking confirmations, reminders, promotions	SMS, Email, WhatsApp, In-app	Define trigger conditions for each type
+Checkout	Settle payments, receive final invoice, submit review	Dashboard, Payment system	Include post-stay feedback workflow
+Placeholders / Notes:
+•	Add flow diagrams for each stage 
+•	Define conditional paths (e.g., cancellations, VIP upgrades) 
+4. Functional Specifications
+4.1 Accommodation Booking
+•	Room selection 
+•	Date picker & availability 
+•	Guest info collection 
+•	Optional add-ons 
+•	Booking confirmation 
+4.2 Restaurant Reservations
+•	Menu viewing 
+•	Table reservation (date/time, guest count) 
+•	Special requests 
+4.3 Nightclub Booking
+•	Event browsing 
+•	Ticket selection (VIP/standard) 
+•	QR/ticket generation 
+4.4 Rooftop Bar Reservations
+•	Table selection (Regular/VIP) 
+•	Special packages 
+4.5 Swimming Pool Booking
+•	Time-slot selection 
+•	Guest/visitor distinction 
+4.6 Laundry Services
+•	Item selection & quantity 
+•	Pickup/drop-off scheduling 
+•	Status tracking 
+4.7 Barber/Salon Appointments
+•	Service selection 
+•	Staff selection (optional) 
+•	Date/time booking 
+4.8 Parking
+•	Slot availability info 
+•	Optional reservation 
+4.9 Guest Dashboard
+•	View bookings 
+•	Modify/cancel bookings 
+•	Download receipts/invoices 
+•	Submit feedback 
+4.10 Notifications
+•	Booking confirmation 
+•	Payment confirmation 
+•	Event reminders 
+•	Promotions/alerts 
+4.11 Search & Filtering
+•	Rooms, services, events 
+•	Filter by date, category, price, availability 
+4.12 Payments
+•	Multiple methods (to be defined) 
+•	Payment confirmation & receipt delivery 
+4.13 Content Updates
+•	Admin-editable content (pricing, events, menus, images, descriptions) 
+Placeholders / Notes:
+•	Define inputs, outputs, and validations for each feature 
+•	Include error-handling scenarios 
+5. Workflows
+Workflow	Description	Key Steps / Screens	Notes
+Room Booking	Guest selects room & books	Room page → Calendar → Booking form → Payment → Confirmation	Include VIP/extras
+Restaurant Reservation	Table booking	Menu → Booking form → Confirmation	Special requests optional
+Nightclub Booking	Event ticketing	Event page → Ticket selection → Payment → QR code	VIP table management
+Rooftop Bar Booking	Table selection	Table selection → Booking form → Confirmation	Include bottle service option
+Swimming Pool	Time-slot booking	Pool page → Select slot → Confirm	Guest/visitor differentiation
+Laundry Services	Request & track	Service selection → Pickup/drop-off → Status update	Include pricing & estimated completion
+Barber/Salon	Appointment booking	Service selection → Staff/date/time → Confirmation	Optional special requests
+Guest Dashboard	View/manage bookings	Dashboard → Bookings list → Modify/Cancel → Receipts → Feedback	Aggregate all bookings/services
+Notifications	Alert management	Trigger events → Send SMS/Email/WhatsApp → Record delivery	Include reminder & promo triggers
+Payment Confirmation	Payment verification	Payment → System confirms → Receipt sent	Track failed/retry payments
+Placeholders / Notes:
+•	Include flow diagrams for each workflow 
+•	Define alternative paths (e.g., fully booked, payment failure) 
+6. User Roles & Permissions
+Role	Access / Capabilities	Notes
+Guest / Visitor	View facilities, book rooms/services, manage bookings, receive notifications	Base functionality
+VIP Guest	Same as Guest + access to VIP tables/services	Optional future enhancement
+
+7. Notifications & Communication
+Notification Type	Trigger	Channel	Template / Content Notes
+Booking Confirmation	After booking	SMS / Email / WhatsApp	Include booking details, reference number
+Payment Confirmation	After payment	SMS / Email / WhatsApp	Include payment method & receipt
+Reminders	Upcoming booking	SMS / Email	Include date/time, location, services
+Event / Promotion	Special event or offer	SMS / Email / In-app	Optional targeted offers
+Post-Stay Feedback	After checkout	Email / App	Encourage review submission
+
+8. Optional / Future Enhancements
+Feature	Description	Dependencies / Notes
+Loyalty Program	Points & rewards	Needs booking/payment integration
+Personalized Recommendations	Based on past bookings	Requires guest history data
+Promotions / Discount Codes	Apply to rooms, services, events	Admin interface needed
+Multilingual Support	Translate app content	Optional UI/UX feature
+Guest Reviews & Ratings	Rooms, services, events	Requires dashboard support
+Interactive Event Calendar	Visual event booking	Requires event management integration
+
+9. Additional Artifacts to Include
+•	Wireframes / screen mockups 
+•	Content hierarchy / navigation structure 
+•	Micro-interaction and UI notes (loading states, errors) 
+•	Policy & rules documentation (cancellation, pool, dress code, parking) 
+•	Data placeholders for content updates (menus, pricing, events) 
+This skeleton provides a complete framework for Mofel Royale’s app documentation. Once filled, it will serve as the authoritative reference for designers, content teams, and developers, ensuring no features, workflows, or content elements are missed.
+ 
+🗂️ Mofel Royale App – Customer-Facing Side Comprehensive Documentation
+1. Overview & Context
+Objective:
+•	Provide a luxury, seamless, and accessible experience for all guests. 
+•	Integrate booking, facility access, VIP services, notifications, loyalty programs, and personalization into a unified app interface. 
+•	Support multilingual accessibility and offline functionality. 
+Context:
+•	Guests interact with Mofel Royale via mobile and web applications. 
+•	Experiences span accommodation, dining, nightlife, rooftop bar, pool, laundry, barber & salon, parking, and VIP services. 
+•	Guest types include standard, VIP, and returning loyalty members. 
+Scope:
+•	All features and workflows that a guest can access directly. 
+•	Includes user account management, booking, notifications, loyalty program, and personalization. 
+•	Excludes internal staff operations and administrative modules. 
+2. Guest Personas & User Roles
+1.	Standard Guest – Access to bookings, services, notifications, and loyalty program. 
+2.	VIP Guest – Priority booking, VIP lounges, rooftop bar VIP section, exclusive offers, concierge services. 
+3.	Returning Guest – Personalized recommendations based on previous visits. 
+3. Guest Workflows & Journeys
+3.1 Guest Onboarding
+•	Account creation via email, phone, or social login. 
+•	Initial selection of language, accessibility preferences, and loyalty program enrollment. 
+•	Optional MFA and biometric login setup for security. 
+3.2 Booking Workflow
+1.	Browse available rooms, services, and facilities. 
+2.	Select dates, room type, and additional services (laundry, barber, salon, pool, events). 
+3.	Apply promotions or VIP perks. 
+4.	Confirm booking and make secure payment. 
+5.	Receive confirmation notifications, downloadable PDF receipt, and offline cached details. 
+3.3 Facility Access & Usage
+•	Restaurant & Nightclub: Reserve tables, view menus, VIP seating selection. 
+•	Rooftop Bar: Standard and VIP seating, special events, and happy hour notifications. 
+•	Swimming Pool: Reservation, access rules, and VIP cabana booking. 
+•	Laundry & Barber/Salon: Schedule services, receive completion alerts, payment. 
+•	Parking: Reserve slots, receive entry/exit guidance. 
+3.4 Loyalty & Rewards
+•	Track points earned per stay or service. 
+•	View VIP tier status, redeem rewards, and receive personalized promotions. 
+•	Offline mode displays cached points and tier details. 
+3.5 Notifications & Communication
+•	Booking confirmations, service updates, VIP alerts, promotions, reminders. 
+•	Delivered via in-app notifications, SMS, or email. 
+•	Offline notifications displayed when connectivity resumes. 
+3.6 Guest Security Workflow
+•	Login via username/password, MFA, or biometrics. 
+•	Alerts for suspicious logins or unusual transactions. 
+•	VIP data and loyalty points protected with encryption. 
+3.7 Accessibility & Offline Journeys
+•	High-contrast mode, adjustable font sizes, screen reader support, color-blind mode. 
+•	Text-to-speech, closed captions, audio cues, haptic feedback. 
+•	Offline caching for bookings, loyalty, facility information, and notifications. 
+4. Features & Modules
+4.1 Booking & Reservations
+•	Room booking, facility/service reservations, VIP prioritization, promotions, dynamic pricing. 
+4.2 Guest Dashboard
+•	Overview of bookings, loyalty points, VIP tier, upcoming events, notifications. 
+•	Quick access to services: laundry, barber, salon, pool, restaurant. 
+4.3 Loyalty & VIP Programs
+•	Tier tracking, points accumulation, reward redemption, VIP-specific perks. 
+4.4 Notifications & Alerts
+•	Multilingual, offline-capable, personalized, and event-aware. 
+4.5 Content Catalog
+•	Room descriptions, menus, event schedules, VIP services, facility info. 
+•	Multilingual support with offline caching. 
+4.6 Accessibility Module
+•	Visual, auditory, motor, and cognitive accessibility features integrated across the app. 
+4.7 Security & Privacy
+•	Account authentication (password/MFA/biometric), secure payments, encrypted VIP/loyalty data. 
+4.8 Offline Mode
+•	Cached bookings, loyalty points, VIP data, notifications, and facility content. 
+•	Sync mechanism ensures updates upon connectivity restoration. 
+4.9 Micro-Interactions
+•	Visual and haptic feedback for actions, confirmations, and errors. 
+•	Accessible and multilingual-friendly. 
+5. Content & Interface Elements
+•	Navigation: Top-level menu with sections for bookings, services, loyalty, VIP, notifications, account settings. 
+•	Search & Filters: For rooms, services, facilities, events, promotions. 
+•	Interactive Cards: Facility info, promotions, VIP perks. 
+•	Forms & Input Fields: Booking, service requests, payment, feedback. 
+•	Feedback & Alerts: Micro-interactions, toast notifications, offline alerts, security warnings. 
+•	Multilingual Labels & Instructions: All UI elements translated in supported languages. 
+6. Functional Specifications
+Feature	Functionality	Notes
+Room & Facility Booking	Select, reserve, and pay for rooms/services	Includes VIP priority, offline caching
+Payment & Security	Secure transactions, PCI DSS compliance, fraud detection	Supports multiple gateways
+Loyalty Program	Points accumulation, redemption, tier upgrade	Offline access, VIP-specific perks
+Notifications	In-app, SMS, email	Offline storage, multilingual support
+Accessibility	High contrast, screen readers, text-to-speech, haptic feedback	Integrates with all guest interactions
+Offline Mode	Cached bookings, loyalty, VIP content, facility info	Automatic sync, conflict resolution
+Micro-Interactions	Feedback for every interaction	Accessible, multilingual, VIP-aware
+Content Management	Dynamic updates to menus, rooms, events	Cached for offline, supports translations
+Security Features	MFA, biometric login, alerts, encrypted VIP data	Guest guidance provided
+
+7. Previously Unlisted / Additional Customer-Facing Items
+1.	Advanced Accessibility Options – voice-over, gesture simplification, simplified language, step-by-step guidance. 
+2.	Offline Mode Enhancements – cached bookings, notifications, loyalty points, VIP content. 
+3.	Guest Security Features – biometric login, MFA, secure payments, suspicious activity alerts. 
+4.	Guest Guidance & Education – in-app tutorials for security, bookings, loyalty program, and VIP perks. 
+5.	Visual Indicators for Offline vs Online Data – icons and status messages to guide guest expectations. 
+8. Cross-Cutting Considerations
+•	VIP Integration: All workflows, micro-interactions, notifications, and loyalty features distinguish VIP users. 
+•	Multilingual Support: Full coverage of English, Swahili, French, Spanish, German, Mandarin, Arabic, Portuguese, Hindi, Russian. 
+•	Accessibility: Embedded in all screens, forms, and interactions. 
+•	Offline Support: Critical information and workflows remain functional with cached data. 
+•	Security & Privacy: Integrated into account management, transactions, VIP data, and offline mode. 
+9. Summary
+The customer-facing Mofel Royale app delivers a luxury, secure, accessible, and personalized experience across all guest touchpoints. Features include:
+•	Seamless booking, service access, and loyalty management. 
+•	VIP differentiation and personalized recommendations. 
+•	Advanced accessibility and offline support for inclusivity and reliability. 
+•	Secure account management and payment processing, including alerts and guidance. 
+•	Dynamic content and multilingual support, integrated with micro-interactions for engagement. 
+The combination of workflows, functional modules, content catalog, accessibility, offline mode, and security features ensures guests experience continuity, convenience, and luxury, regardless of connectivity or ability.
+This document now fully consolidates all customer-facing elements, including previously discussed items (workflows, features, micro-interactions, accessibility, offline, VIP, and security) and unlisted enhancements, forming a complete blueprint for development and implementation.
+
+ 
+🗂️ Mofel Royale App – Overview & Context Documentation
+1. App Identity
+1.1 Facility Name:
+Mofel Royale – a luxury multi-facility hotel in Mitunguu, Meru.
+1.2 Location:
+•	Address: Mitunguu, Meru County, Kenya 
+•	Geographical Context: Situated in a region accessible to local and international tourists, with ample space for accommodations, events, and recreational activities. 
+1.3 App Purpose:
+•	Serve as a digital concierge for guests of Mofel Royale. 
+•	Provide a centralized platform for discovering facilities, making reservations, managing bookings, and accessing services. 
+•	Enhance guest experience, streamline bookings, and improve engagement with the hotel’s facilities. 
+2. Context
+2.1 Market Context:
+•	Mitunguu is a growing tourism and leisure area in Meru, attracting both domestic and regional travelers. 
+•	Guests expect convenient digital access for hotel facilities, bookings, and event information. 
+•	Competition from other hotels and lodges in the region necessitates a feature-rich, guest-friendly app. 
+2.2 Hotel Facilities Overview:
+Mofel Royale is a multi-service hotel with:
+•	Accommodation: Standard, Deluxe, Executive rooms 
+•	Restaurant 
+•	Nightclub 
+•	Rooftop Bar: Regular & VIP sections 
+•	Swimming Pool 
+•	Laundry services 
+•	Barber & Salon 
+•	Parking 
+2.3 Guest Needs & Expectations:
+•	Easy discovery of facilities and services 
+•	Simple, intuitive booking for rooms, restaurant, and special services 
+•	Secure, reliable payment options 
+•	Timely notifications and confirmations 
+•	Ability to manage bookings and access invoices 
+•	Access to event schedules, menus, and VIP services 
+3. Objectives
+3.1 Primary Objectives:
+1.	Provide a complete digital representation of Mofel Royale for prospective and existing guests. 
+2.	Allow online reservations and booking management for rooms, restaurant tables, nightclub events, rooftop bar, pool slots, and salon/laundry services. 
+3.	Deliver real-time notifications and confirmations for bookings, payments, and upcoming events. 
+4.	Ensure consistent guest experience across all services, promoting brand loyalty and satisfaction. 
+3.2 Secondary Objectives (Future Consideration):
+1.	Introduce personalized recommendations based on past guest activity. 
+2.	Implement loyalty programs and reward systems. 
+3.	Provide multilingual support for international guests. 
+4.	Enable promotional campaigns and special offer notifications. 
+4. Scope of the App
+4.1 In-Scope Features:
+•	Guest discovery of Mofel Royale’s facilities. 
+•	Detailed content for all hotel amenities, services, and event offerings. 
+•	Online booking and reservations for: 
+o	Rooms (all categories) 
+o	Restaurant tables 
+o	Nightclub events (VIP/regular) 
+o	Rooftop bar (VIP/regular) 
+o	Swimming pool access 
+o	Laundry services 
+o	Barber/Salon appointments 
+•	Guest dashboard for booking management, receipts, and feedback. 
+•	Notifications via SMS, Email, WhatsApp (or in-app) for confirmations, reminders, and promotions. 
+4.2 Out-of-Scope (for initial release):
+•	Staff/admin operational tools (inventory, POS, internal reporting). 
+•	Loyalty programs (planned for later phases). 
+•	Multilingual content (optional enhancement). 
+•	Complex analytics or AI-driven recommendations (future phase). 
+5. Background Information
+5.1 Hotel History and Positioning:
+•	Mofel Royale is positioned as a premium hospitality destination in Mitunguu, Meru. 
+•	Emphasis on luxury accommodation, entertainment, dining, and guest services. 
+•	Combines leisure, nightlife, and service-oriented experiences under one property. 
+5.2 Regional Importance:
+•	Serves both local residents and tourists visiting Meru. 
+•	Provides a unique all-in-one facility experience, including VIP nightlife and recreational amenities. 
+5.3 Digital Transformation Motivation:
+•	Increasing demand for digital booking and service management. 
+•	Need to reduce reliance on phone/email bookings for efficiency. 
+•	Enhance guest convenience, streamline operations, and increase bookings via a digital platform. 
+6. Deliverables for Overview & Context Section
+Section	Deliverable	Notes
+App Identity	Name, location, purpose	Concise statements, include tagline if desired
+Context	Market overview, hotel facilities, guest needs	Include photos or diagrams if available
+Objectives	Primary & secondary objectives	Should be measurable where possible
+Scope	In-scope and out-of-scope features	Clear boundaries to guide development
+Background	Hotel history, positioning, regional importance, digital motivation	Provide context for design and development decisions
+
+✅ Summary:
+This document fully defines the Overview & Context of the Mofel Royale app, establishing why the app exists, who it serves, and what it aims to achieve. It also clarifies scope boundaries and sets the stage for subsequent documentation like Facilities, Guest Journey, and Functional Specifications.
+
+ 
+🗂️ Mofel Royale App – Facilities & Content Catalog Documentation
+1. Section Purpose
+Objective:
+•	To provide a complete and organized inventory of all facilities, services, and content that will appear in the Mofel Royale app. 
+•	To define descriptions, features, pricing, images, policies, and rules for each facility. 
+•	To serve as a reference for content creation, app design, and functional implementation. 
+Context:
+•	Mofel Royale offers a multi-facility experience, combining accommodation, dining, entertainment, wellness, and convenience services. 
+•	Clear documentation ensures accurate content representation in the app and consistency for guest interactions. 
+2. Scope
+In-Scope:
+•	Detailed catalog of all guest-facing facilities and services. 
+•	Content for rooms, restaurant, nightclub, rooftop bar, pool, laundry, barber/salon, and parking. 
+•	Policies, rules, and operational details relevant to guest use. 
+•	Multimedia content placeholders (images, videos) for visual representation in the app. 
+Out-of-Scope:
+•	Internal operational content (staff-only areas, POS systems). 
+•	Analytics or reports associated with service usage. 
+•	Admin dashboard functionality (covered in future documentation). 
+3. Facilities Overview
+The catalog is organized by facility type. Each entry should include the following elements:
+Standard Elements for Each Facility:
+1.	Name – Facility or service name 
+2.	Description – Summary of purpose and offerings 
+3.	Features / Amenities – Key functionalities or perks 
+4.	Pricing – Standard rates, optional services, packages 
+5.	Images / Media – Reference images, galleries, or videos 
+6.	Rules / Policies – Guest rules, restrictions, and operating guidelines 
+3.1 Accommodation
+Element	Details
+Name	Standard, Deluxe, Executive Rooms
+Description	Guest rooms with varying levels of luxury and amenities
+Features / Amenities	AC, Wi-Fi, TV, mini-fridge, safe, en-suite bathroom, room service
+Pricing	Per night, tiered by room category
+Images / Media	Room photos, 360-degree views, amenity images
+Rules / Policies	Check-in: 2 PM, Check-out: 11 AM, Cancellation policy, Max occupancy per room
+Optional Add-ons:
+•	Extra bed, Breakfast package, Late checkout 
+3.2 Restaurant
+Element	Details
+Name	Mofel Royale Restaurant
+Description	Full-service dining with diverse cuisine options
+Features / Amenities	Indoor/outdoor seating, menu categories (starters, mains, desserts, drinks)
+Pricing	Per menu item; packages for groups or events
+Images / Media	Dish images, restaurant interior/exterior
+Rules / Policies	Reservation recommended, dress code, operational hours
+
+3.3 Nightclub
+Element	Details
+Name	Mofel Royale Nightclub
+Description	Live entertainment, DJ nights, themed events
+Features / Amenities	Standard & VIP tables, live music, dance floor, event tickets
+Pricing	Ticketed events, VIP package rates
+Images / Media	Event photos, VIP areas, DJ stages
+Rules / Policies	Age restriction (18+), dress code, booking required for VIP tables
+
+3.4 Rooftop Bar
+Element	Details
+Name	Mofel Royale Rooftop Bar
+Description	Scenic rooftop with regular and VIP seating, beverages and cocktails
+Features / Amenities	Bottle service, private tables, regular & VIP seating
+Pricing	Standard table, VIP packages, minimum spend
+Images / Media	Views, seating arrangements, ambiance photos
+Rules / Policies	Reservation recommended, operating hours, dress code
+
+3.5 Swimming Pool
+Element	Details
+Name	Mofel Royale Swimming Pool
+Description	Outdoor pool area for guests and visitors
+Features / Amenities	Loungers, poolside service, lifeguard on duty
+Pricing	Included for guests, paid access for visitors
+Images / Media	Pool photos, layout diagrams
+Rules / Policies	Time-slot booking, age restrictions, pool safety rules
+
+3.6 Laundry Services
+Element	Details
+Name	Mofel Royale Laundry Services
+Description	Full-service laundry for clothing and linens
+Features / Amenities	Pickup/drop-off, itemized pricing
+Pricing	Per item or per kg
+Images / Media	Service counters, staff performing laundry
+Rules / Policies	Operating hours, completion time, guest responsibility for items
+
+3.7 Barber & Salon
+Element	Details
+Name	Mofel Royale Barber & Salon
+Description	Haircut, grooming, and styling services
+Features / Amenities	Haircuts, shaving, styling, coloring; optional staff selection
+Pricing	Per service
+Images / Media	Salon interior, staff at work, service illustrations
+Rules / Policies	Appointment required, hygiene standards
+
+3.8 Parking
+Element	Details
+Name	Mofel Royale Parking
+Description	Ample parking for guests and visitors
+Features / Amenities	Allocated slots, event overflow, valet service (optional)
+Pricing	Included for guests, optional paid parking for visitors
+Images / Media	Parking layout, signage, security
+Rules / Policies	Access rules, peak-time management, VIP allocation
+
+4. Background Information
+•	Mofel Royale is a multi-service luxury property, designed to provide guests with accommodation, entertainment, and wellness options in one location. 
+•	Each facility has been carefully selected to enhance the guest experience and encourage longer stays and repeat visits. 
+•	The app content must accurately reflect reality, including pricing, rules, and visuals, to maintain trust and brand credibility. 
+5. Objectives of this Section
+1.	Provide complete and structured content for every guest-facing service. 
+2.	Ensure consistency across all facilities in terms of information, policies, and media. 
+3.	Serve as a reference for UI/UX design, booking workflows, and functional implementation. 
+4.	Enable future updates and expansions of services without breaking the content structure. 
+6. Deliverables for Facilities & Content Catalog
+Section	Deliverable	Notes
+Accommodation	Room descriptions, features, pricing, images, rules	Include add-ons
+Restaurant	Menu items, images, table booking info, rules	Include special events
+Nightclub	Event list, VIP packages, ticket pricing, images, rules	Include age restrictions
+Rooftop Bar	Seating options, pricing, images, rules	Include bottle service info
+Swimming Pool	Access info, time slots, rules, images	Highlight guest vs visitor distinction
+Laundry	Service list, pricing, pickup/drop-off, images	Include completion times
+Barber/Salon	Services, pricing, images, appointment details	Optional staff selection
+Parking	Slot info, images, access rules	Include VIP allocations and event overflow
+
+✅ Summary:
+This document establishes a detailed, structured, and content-complete catalog of all guest-facing services at Mofel Royale. It forms the foundation for the guest journey mapping, functional specifications, workflows, and UI design, ensuring all app content is consistent, accurate, and complete.
+
+ 
+🗂️ Mofel Royale App – Guest Journey Map Documentation
+1. Section Purpose
+Objective:
+•	To define a comprehensive view of the guest experience within the Mofel Royale app. 
+•	To map all guest interactions with facilities and services from discovery through post-stay. 
+•	To provide a foundation for functional specifications, workflow design, and UI/UX implementation. 
+Context:
+•	Guests interact with Mofel Royale across multiple facilities: accommodation, dining, entertainment, wellness, and ancillary services. 
+•	A guest journey map ensures seamless experiences, identifies critical touchpoints, and highlights dependencies and optional enhancements. 
+2. Scope
+In-Scope:
+•	All customer-facing interactions with Mofel Royale’s facilities and services. 
+•	Booking flows for rooms, restaurant tables, rooftop bar, nightclub events, pool, laundry, and barber/salon. 
+•	Guest dashboard for booking management, notifications, and post-stay feedback. 
+•	Notification triggers for confirmations, reminders, and promotions. 
+Out-of-Scope:
+•	Staff-facing operational workflows (inventory, POS, internal scheduling). 
+•	Backend administrative features beyond notifications related to guest actions. 
+•	Analytics dashboards or reporting (future enhancement). 
+3. Objectives
+1.	Provide step-by-step mapping of the guest experience in the app. 
+2.	Identify key touchpoints, decision points, and optional guest paths. 
+3.	Highlight dependencies between facilities, bookings, and notifications. 
+4.	Enable functional specification and workflow documentation to be directly derived from the journey. 
+5.	Support UX/UI design by showing the sequence of screens and actions a guest will take. 
+4. Background Information
+•	Mofel Royale offers multi-facility experiences requiring a centralized digital platform for guests. 
+•	Guests expect intuitive, fast, and seamless access to all services and information. 
+•	Journey mapping ensures all interactions are accounted for, including VIP options, special requests, and ancillary services. 
+•	The journey map integrates content from the Facilities & Content Catalog to define where and how each service is presented and accessed. 
+5. Guest Journey Stages
+The journey is divided into seven stages, each describing guest actions, touchpoints, and interactions with the app.
+5.1 Stage 1: Discovery & Information Gathering
+Component	Details
+Guest Actions	Launch app or website → Explore Mofel Royale’s facilities → View images and menus → Access policies and directions
+Touchpoints	Homepage banners, facility pages, FAQ section, interactive map
+Objectives	Introduce facilities, build interest, provide transparent information
+Notes	Include promotional highlights for VIP services or events
+
+5.2 Stage 2: Room Selection & Booking
+Component	Details
+Guest Actions	Select room category (Standard/Deluxe/Executive) → Choose check-in/out dates → Enter guest details → Add optional extras → Confirm booking → Make payment
+Touchpoints	Room pages, booking form, calendar, payment gateway, confirmation notifications
+Objectives	Simplify booking process, reduce errors, allow personalization (VIP or add-ons)
+Notes	Include optional breakfast, early check-in, late checkout
+
+5.3 Stage 3: Restaurant & Bar Reservations
+Component	Details
+Guest Actions	View restaurant menu, rooftop bar, or nightclub events → Select date/time and number of guests → Choose VIP/regular options → Submit special requests → Confirm booking → Receive ticket/QR code
+Touchpoints	Restaurant pages, bar pages, event calendar, booking forms, notifications
+Objectives	Enable seamless reservations and access management for food and entertainment
+Notes	Highlight VIP packages and exclusive promotions
+
+5.4 Stage 4: Guest Services – Pool, Laundry, Barber/Salon
+Component	Details
+Swimming Pool	Select time slot → Confirm booking → Access pool
+Laundry	Select items, quantity → Schedule pickup/drop-off → Track status
+Barber/Salon	Choose service → Select staff (optional) → Schedule appointment → Confirm
+Touchpoints	Service pages, booking forms, confirmation notifications
+Objectives	Ensure guests can schedule and track ancillary services easily
+Notes	Include optional VIP/priority slots where applicable
+
+5.5 Stage 5: Guest Dashboard
+Component	Details
+Guest Actions	View all bookings → Modify or cancel → Download receipts → Submit feedback
+Touchpoints	Dashboard interface, notifications panel
+Objectives	Provide a centralized management interface for all guest interactions
+Notes	Include aggregate view of rooms, events, services, and payments
+
+5.6 Stage 6: Notifications & Alerts
+Component	Details
+Types	Booking confirmations, payment confirmations, reminders, promotional alerts, post-stay feedback requests
+Channels	SMS, Email, WhatsApp, in-app notifications
+Trigger Points	Completion of bookings, payments, approaching reservations, event updates
+Objectives	Keep guests informed and engaged; reduce missed reservations
+Notes	Use personalization (guest name, booking reference, service details)
+
+5.7 Stage 7: Checkout & Post-Stay
+Component	Details
+Guest Actions	Settle outstanding payments → Receive final invoice → Submit feedback or review → Optionally join loyalty program
+Touchpoints	Guest dashboard, payment interface, feedback forms
+Objectives	Complete guest stay seamlessly and encourage repeat engagement
+Notes	Include digital invoice, summary of all services used, and optional survey
+
+6. Optional Enhancements
+Feature	Details
+Personalized Recommendations	Suggest rooms, services, or events based on past activity
+Loyalty Programs	Points and reward system for repeat guests
+Promotions & Discounts	Time-limited offers, VIP packages
+Multilingual Support	Enable translation for international guests
+Guest Reviews & Ratings	Allow rating of rooms, restaurant, and services
+Interactive Event Calendar	Visual interface for browsing and booking events
+
+7. Deliverables for Guest Journey Map Section
+Section	Deliverable	Notes
+Journey Stages	Stage-by-stage guest journey with actions, touchpoints, objectives	Include conditional paths for VIP guests or add-ons
+Flow Diagrams	Visual representation of guest interactions	Map screens, decisions, and notifications
+Touchpoints	All screens, forms, notifications, and interactions	Reference linked content from Facilities Catalog
+Decision Points	Booking options, VIP selections, cancellations	Annotate dependencies and alternative paths
+Optional Enhancements	Future upgrades to journey	Include triggers and placement in the guest flow
+
+✅ Summary:
+The Guest Journey Map document provides a complete blueprint of the guest experience at Mofel Royale. It connects facilities, services, and notifications into a seamless flow, highlighting touchpoints, decision points, and optional enhancements. This document will guide functional specifications, workflow diagrams, and UI/UX design.
+
+ 
+🗂️ Mofel Royale App – Functional Specifications Documentation
+1. Section Purpose
+Objective:
+•	To define all functional requirements of the Mofel Royale app. 
+•	To describe features, inputs, outputs, interactions, validations, and notifications in a structured manner. 
+•	To provide a clear reference for developers, designers, and QA teams before any implementation begins. 
+Context:
+•	Functional specifications are derived from the Guest Journey Map, Facilities & Content Catalog, and Overview & Context. 
+•	They ensure all guest-facing interactions are captured, consistent, and aligned with business objectives. 
+•	Each function is documented independently, but cross-referenced to other workflows and features. 
+2. Scope
+In-Scope:
+•	Guest-facing functionalities: booking, service scheduling, dashboard management, notifications, and content access. 
+•	Support for all facilities and services: rooms, restaurant, rooftop bar, nightclub, pool, laundry, barber/salon, parking. 
+•	Notifications triggered by guest actions (booking confirmation, payment, reminders). 
+•	Search, filtering, and content discovery functionalities. 
+Out-of-Scope (for initial release):
+•	Admin-facing operational management tools. 
+•	Analytics dashboards, AI-driven recommendations, or loyalty programs (future enhancements). 
+•	Multilingual support (optional future feature). 
+3. Objectives
+1.	Provide a complete, unambiguous list of all app functions. 
+2.	Ensure traceability from guest journey stages to functional requirements. 
+3.	Define inputs, outputs, validations, and notifications for each feature. 
+4.	Enable design, development, and testing teams to implement the app efficiently. 
+5.	Allow future scalability and integration of new features without disrupting core functions. 
+4. Background Information
+•	Mofel Royale provides multi-facility services requiring a coordinated app to manage bookings, payments, and service delivery. 
+•	Functional specifications ensure the app delivers reliable and consistent guest experiences. 
+•	Features are designed to support VIP services, optional add-ons, and multiple facility interactions. 
+•	Each specification links to content from the catalog and steps in the guest journey. 
+5. Functional Requirements
+The following functional specifications are organized by feature category, with inputs, outputs, validation rules, and optional notes.
+5.1 Accommodation Booking
+Element	Specification
+Feature	Room booking for Standard, Deluxe, Executive
+Inputs	Room type, check-in/check-out dates, guest info, optional add-ons
+Outputs	Booking confirmation, room availability update, invoice/receipt
+Validations	Date availability, max occupancy, add-on options, required fields
+Notifications	Booking confirmation (SMS, Email, App)
+Notes	Optional VIP upgrades and packages can be selected
+
+5.2 Restaurant Reservations
+Element	Specification
+Feature	Table booking for restaurant
+Inputs	Date, time, guest count, special requests
+Outputs	Table confirmation, reservation ID
+Validations	Max table capacity, input formats, conflict checking
+Notifications	Booking confirmation, reminder before reservation
+Notes	Highlight special events or VIP tables in app
+
+5.3 Nightclub Booking
+Element	Specification
+Feature	Event booking for nightclub
+Inputs	Event selection, ticket type (VIP/regular), number of attendees
+Outputs	QR code / ticket confirmation, booking ID
+Validations	Age restriction (18+), max capacity, VIP availability
+Notifications	Booking confirmation, event reminders
+Notes	VIP tables or packages optional, linked to payments
+
+5.4 Rooftop Bar Reservations
+Element	Specification
+Feature	Table booking for rooftop bar (regular & VIP)
+Inputs	Date, time, table type, special packages
+Outputs	Confirmation, reservation ID, minimum spend info
+Validations	Table availability, time conflicts, VIP allocation
+Notifications	Booking confirmation, reminders
+Notes	Optional bottle service or VIP package selection
+
+5.5 Swimming Pool Booking
+Element	Specification
+Feature	Time-slot booking for pool
+Inputs	Time-slot selection, guest/visitor type
+Outputs	Slot confirmation, availability update
+Validations	Max capacity per slot, booking limits, guest/visitor distinction
+Notifications	Booking confirmation, reminder before time-slot
+Notes	Optional VIP priority slots for future release
+
+5.6 Laundry Services
+Element	Specification
+Feature	Laundry service request and tracking
+Inputs	Items, quantity, pickup/drop-off date/time
+Outputs	Service confirmation, status updates, estimated completion
+Validations	Required fields, service type verification
+Notifications	Request confirmation, completion alert
+Notes	Optional express service in future enhancements
+
+5.7 Barber & Salon Appointments
+Element	Specification
+Feature	Appointment scheduling for barber/salon
+Inputs	Service type, date/time, staff selection (optional)
+Outputs	Appointment confirmation, booking ID
+Validations	Staff availability, time conflict, service selection
+Notifications	Booking confirmation, reminder before appointment
+Notes	Optional VIP/priority slots can be added later
+
+5.8 Parking Management
+Element	Specification
+Feature	Guest and visitor parking availability and reservation
+Inputs	Parking slot request (optional), guest ID
+Outputs	Confirmation of slot allocation
+Validations	Availability, peak-time restrictions
+Notifications	Parking confirmation (optional)
+Notes	VIP or reserved slots optional
+
+5.9 Guest Dashboard
+Element	Specification
+Feature	Centralized management of all bookings and services
+Inputs	User login, view/filter bookings, update/cancel bookings
+Outputs	Updated booking info, downloadable invoices, feedback submission
+Validations	Correct user authentication, booking ownership
+Notifications	Updates for modified/cancelled bookings, reminders
+Notes	Aggregates all guest interactions in one interface
+
+5.10 Notifications & Alerts
+Element	Specification
+Feature	Notifications for bookings, payments, reminders, promotions
+Inputs	Trigger events (booking, payment, approaching reservation)
+Outputs	Delivery via SMS, Email, WhatsApp, in-app
+Validations	Ensure guest has opted in, message content completeness
+Notes	Personalized with guest name, booking reference, and service details
+
+5.11 Search & Filtering
+Element	Specification
+Feature	Filter and search rooms, services, and events
+Inputs	Filters: date, category, price, availability
+Outputs	Filtered results displayed in list or grid
+Validations	Correct filter format, availability checks
+Notes	Supports guest convenience and decision-making
+
+5.12 Payment Processing
+Element	Specification
+Feature	Secure payment for rooms, events, and services
+Inputs	Payment method, amount, billing info
+Outputs	Payment confirmation, digital receipt
+Validations	Amount accuracy, payment method verification, confirmation of success/failure
+Notifications	Payment receipt delivery via chosen channel
+Notes	Future support for multiple payment providers and split payments
+
+5.13 Content Management (Guest-Facing)
+Element	Specification
+Feature	Display content for facilities, services, and events
+Inputs	Updated menus, images, pricing, policies
+Outputs	Updated information visible in app
+Validations	Content formatting, completeness, media loading verification
+Notes	Admin interface handles updates (future documentation)
+
+6. Background Information
+•	Functional specifications tie together the Guest Journey and Facilities Catalog. 
+•	Each specification ensures reliable, consistent, and predictable app behavior. 
+•	Validation rules guarantee correct data input and conflict-free booking. 
+•	Notifications are triggered automatically for every guest interaction that requires confirmation or alert. 
+•	Specifications are scalable to include VIP options, loyalty programs, and additional services in future updates. 
+7. Deliverables for Functional Specifications Section
+Section	Deliverable	Notes
+Feature Definition	List of all features	Categorized by facility/service
+Inputs & Outputs	For each feature	Ensure traceable to guest journey and content catalog
+Validation Rules	Input, availability, and conflict checks	Prevent errors and double-bookings
+Notifications	Trigger events, channels, content	For confirmations, reminders, promotions
+Notes & Optional Enhancements	VIP options, add-ons, future services	Allow phased implementation
+
+✅ Summary:
+The Functional Specifications document provides a complete blueprint of app functionality, defining what the app must do, how it responds to guest input, and what outputs and notifications are expected. It ensures developer clarity, QA verification, and UX alignment before any technical design or coding begins.
+
+ 
+🗂️ Mofel Royale App – Workflows Documentation
+1. Section Purpose
+Objective:
+•	To define step-by-step workflows for all guest-facing interactions in the Mofel Royale app. 
+•	To translate functional specifications and guest journey stages into actionable processes for implementation. 
+•	To provide a foundation for UI/UX design, development, and quality assurance. 
+Context:
+•	Mofel Royale offers multi-facility services, requiring coordinated workflows for bookings, scheduling, payments, and notifications. 
+•	Workflow documentation ensures process clarity, consistency, and seamless guest experiences, reducing errors or conflicts. 
+•	Workflows are linked to content from the Facilities & Content Catalog and functional specifications. 
+2. Scope
+In-Scope:
+•	Step-by-step workflows for all guest-facing processes: 
+o	Room booking, restaurant reservations, rooftop bar, nightclub events 
+o	Swimming pool access, laundry services, barber/salon appointments 
+o	Guest dashboard actions (view, modify, cancel bookings) 
+o	Notifications and alerts triggered by guest actions 
+o	Payment and checkout flows 
+•	Workflows include decision points, validations, and optional enhancements. 
+Out-of-Scope:
+•	Staff-facing operational workflows (inventory, POS, internal management). 
+•	Analytics or reporting processes. 
+•	Backend system administration workflows. 
+3. Objectives
+1.	Provide step-by-step workflows for each key guest action. 
+2.	Identify decision points, conditional paths, and alternative flows (e.g., VIP options, add-ons). 
+3.	Map inputs, outputs, and notifications at each workflow stage. 
+4.	Enable UI/UX and development teams to design screens and logic based on workflows. 
+5.	Ensure consistency, traceability, and completeness across all guest interactions. 
+4. Background Information
+•	Mofel Royale offers a complex, multi-service guest experience. 
+•	Workflows integrate booking processes, content presentation, payment handling, and notifications. 
+•	Each workflow is modular to allow for future enhancements, including VIP packages, loyalty programs, and promotional offers. 
+•	Workflows ensure that all guest-facing processes are error-free, clear, and efficient, enhancing satisfaction and retention. 
+5. Workflow Definitions
+The workflows are organized by facility/service category, corresponding to guest journey stages and functional specifications.
+5.1 Room Booking Workflow
+Steps:
+1.	Guest opens app → selects “Accommodation” 
+2.	Browse room categories (Standard, Deluxe, Executive) 
+3.	Select check-in and check-out dates 
+4.	Input guest details (name, contact, preferences) 
+5.	Optional add-ons (breakfast, early check-in, VIP upgrades) 
+6.	App validates availability and input fields 
+7.	Guest proceeds to payment → selects payment method 
+8.	Payment confirmation received → booking confirmation sent via notification 
+9.	Booking recorded in guest dashboard 
+Decision Points:
+•	Room availability 
+•	VIP upgrade selection 
+•	Optional add-ons 
+Notifications: Booking confirmation, payment receipt
+5.2 Restaurant Reservation Workflow
+Steps:
+1.	Guest selects “Restaurant” → view menu and seating options 
+2.	Select date, time, and guest count 
+3.	Optional special requests (dietary restrictions, table preference) 
+4.	System validates availability 
+5.	Guest confirms booking → receives confirmation and reservation ID 
+6.	Optional reminder sent before reservation 
+7.	Booking visible in guest dashboard 
+Decision Points:
+•	Table availability 
+•	Special event booking (VIP events) 
+Notifications: Reservation confirmation, reminders
+5.3 Nightclub Booking Workflow
+Steps:
+1.	Guest selects “Nightclub” → browse events 
+2.	Select event, ticket type (VIP/regular), and number of attendees 
+3.	System validates age restriction (18+) and ticket availability 
+4.	Guest confirms booking → payment process initiated 
+5.	QR code / ticket confirmation generated 
+6.	Booking recorded in guest dashboard 
+7.	Reminder notification sent prior to event 
+Decision Points:
+•	VIP or regular table selection 
+•	Age verification 
+•	Event capacity check 
+Notifications: Booking confirmation, QR code, event reminder
+5.4 Rooftop Bar Reservation Workflow
+Steps:
+1.	Guest selects “Rooftop Bar” → choose table type (regular/VIP) 
+2.	Select date, time, and optional packages (bottle service) 
+3.	System validates table availability 
+4.	Guest confirms booking → payment (if required) 
+5.	Confirmation sent via notification 
+6.	Reservation visible in dashboard 
+Decision Points:
+•	VIP package selection 
+•	Minimum spend requirements 
+Notifications: Confirmation, reminder
+5.5 Swimming Pool Booking Workflow
+Steps:
+1.	Guest selects “Swimming Pool” → choose time-slot 
+2.	System validates capacity and guest type (guest vs visitor) 
+3.	Confirm booking 
+4.	Booking recorded in guest dashboard 
+5.	Reminder notification before pool time 
+Decision Points:
+•	Slot availability 
+•	VIP priority slots (future) 
+Notifications: Confirmation, reminder
+5.6 Laundry Service Workflow
+Steps:
+1.	Guest selects “Laundry Services” → select items and quantity 
+2.	Choose pickup/drop-off date and time 
+3.	System validates inputs 
+4.	Confirm service → status updates sent (in-progress, completed) 
+5.	Booking appears in dashboard 
+6.	Completion notification sent 
+Decision Points:
+•	Pickup/drop-off time 
+•	Optional express service 
+Notifications: Request confirmation, completion update
+5.7 Barber & Salon Appointment Workflow
+Steps:
+1.	Guest selects “Barber/Salon” → choose service type 
+2.	Optional staff selection 
+3.	Select date and time 
+4.	System validates staff availability and time-slot 
+5.	Guest confirms appointment → booking ID generated 
+6.	Appointment appears in dashboard 
+7.	Reminder notification sent 
+Decision Points:
+•	Staff selection 
+•	VIP/priority slots (optional) 
+Notifications: Appointment confirmation, reminder
+5.8 Guest Dashboard Workflow
+Steps:
+1.	Guest logs in → access dashboard 
+2.	View all active and past bookings 
+3.	Modify or cancel bookings → system validates eligibility 
+4.	Download receipts or invoices 
+5.	Submit feedback for services used 
+6.	Dashboard updates in real-time 
+Decision Points:
+•	Cancellation policies 
+•	Modifications allowed only before deadlines 
+Notifications: Updates for modified/cancelled bookings, feedback confirmation
+5.9 Notification & Alert Workflow
+Steps:
+1.	Guest performs action (booking, payment, cancellation) 
+2.	System triggers notification based on action type 
+3.	Notification delivered via chosen channel (SMS, Email, WhatsApp, In-app) 
+4.	Guest receives confirmation, reminder, or promotional message 
+Decision Points:
+•	Opt-in/opt-out preferences 
+•	Message personalization (guest name, booking reference) 
+5.10 Payment & Checkout Workflow
+Steps:
+1.	Guest selects service → initiates payment 
+2.	Enter payment details → system validates 
+3.	Process payment → confirm success/failure 
+4.	Generate digital receipt → deliver notification 
+5.	Update guest dashboard with payment status 
+Decision Points:
+•	Payment success/failure handling 
+•	Optional split payment or partial payment in future releases 
+6. Background Information
+•	Workflows provide a step-by-step guide for every guest interaction. 
+•	They integrate content, functional specifications, and journey mapping. 
+•	Decision points highlight areas where guest choices or constraints affect the flow. 
+•	Workflows ensure notifications, validations, and outputs are triggered consistently. 
+•	Modular design allows future scalability: VIP services, loyalty programs, promotions. 
+7. Deliverables for Workflows Section
+Section	Deliverable	Notes
+Step-by-Step Workflow	Each guest action with steps and touchpoints	Include conditional paths
+Decision Points	Choices, constraints, alternatives	Highlight VIP/add-on options
+Inputs & Outputs	Data input, validation, output	Link to functional specifications
+Notifications	Trigger, content, delivery channel	Confirmed for each workflow stage
+Visual Diagrams	Flowcharts illustrating workflows	Optional but recommended for clarity
+
+✅ Summary:
+The Workflows document provides a blueprint of all guest-facing processes, connecting functional specifications, content, and journey mapping into actionable steps. It enables development, QA, and UX/UI teams to design seamless and error-free experiences, with traceable decision points, notifications, and outputs.
+
+ 
+🗂️ Mofel Royale App – User Roles & Permissions Documentation
+1. Section Purpose
+Objective:
+•	To define all user roles and associated permissions for the Mofel Royale app. 
+•	To ensure secure, controlled access to features and content. 
+•	To differentiate VIP privileges, standard guest access, and potential future roles. 
+•	To provide a reference for development, testing, and security implementation. 
+Context:
+•	Mofel Royale is a multi-facility luxury property, offering features such as VIP tables, special packages, and guest dashboards. 
+•	Proper role and permission management ensures: 
+o	Guests only access features relevant to their booking type or membership level 
+o	VIP services are restricted to eligible users 
+o	Security, privacy, and operational consistency are maintained 
+2. Scope
+In-Scope:
+•	Definition of all user types interacting with the app. 
+•	Permissions and access rules for each role. 
+•	VIP differentiation and optional add-ons. 
+•	Access to dashboards, bookings, payments, and content. 
+Out-of-Scope:
+•	Staff/admin roles for internal operations (covered in future operational management documentation). 
+•	System-wide security protocols beyond user access control. 
+3. Objectives
+1.	Define all user roles with specific permissions. 
+2.	Differentiate between standard and VIP guest experiences. 
+3.	Ensure secure and controlled access to bookings, payments, and content. 
+4.	Enable future scalability for loyalty programs, staff roles, or additional guest categories. 
+5.	Provide a reference for functional implementation, QA, and compliance. 
+4. Background Information
+•	Mofel Royale provides tiered guest experiences (Standard vs VIP). 
+•	Guest access must be aligned with booking type, service eligibility, and privacy requirements. 
+•	Roles are primarily guest-facing, with VIP differentiation affecting facility access, service availability, and special notifications. 
+•	Permissions are enforced in-app, ensuring guests only see and interact with eligible content and options. 
+5. User Roles Definition
+5.1 Standard Guest
+Element	Details
+Role Name	Standard Guest
+Description	Regular guest with access to general services and standard facilities
+Permissions	- Browse all facilities and services
+- Book rooms, restaurant tables, pool, laundry, barber/salon
+- Access guest dashboard
+- Receive notifications for own bookings
+- Submit feedback
+Restrictions	- Cannot access VIP tables or packages
+- Cannot book exclusive VIP events
+- Cannot modify bookings beyond standard limits
+Notes	Default role for all regular bookings; no additional fees required
+
+5.2 VIP Guest
+Element	Details
+Role Name	VIP Guest
+Description	Premium guest with access to exclusive services and priority options
+Permissions	- All Standard Guest permissions
+- Access VIP tables at rooftop bar, nightclub, and special events
+- Optional priority slots for pool, barber/salon, and laundry
+- Early notifications of promotions and special packages
+- Personalized offers and recommendations (future enhancement)
+Restrictions	- Access only applies to VIP-designated services and areas
+Notes	VIP status may be assigned via booking type, package selection, or loyalty program in future updates
+
+5.3 Guest Dashboard User
+Element	Details
+Role Name	Dashboard User (all guests)
+Description	Access to the centralized dashboard for managing bookings and payments
+Permissions	- View all active and past bookings
+- Modify or cancel eligible bookings
+- Download invoices
+- Submit feedback
+- Access notifications panel
+Restrictions	- Cannot access bookings not belonging to them
+- Cannot alter VIP-only bookings if not VIP
+Notes	Role applies automatically to all registered guests
+
+5.4 Guest Notifications Recipient
+Element	Details
+Role Name	Notifications Recipient
+Description	Receives automated communications triggered by app events
+Permissions	- Receive SMS, email, WhatsApp, or in-app notifications for bookings, payments, reminders, and promotions
+Restrictions	- Must be opted-in for chosen channels
+- Content personalized only for relevant bookings
+Notes	Role assigned automatically based on guest profile and booking history
+
+5.5 Guest Service Modifier (Optional)
+Element	Details
+Role Name	Service Modifier
+Description	Can modify or cancel bookings/services within app rules
+Permissions	- Modify bookings for rooms, restaurant, pool, barber/salon
+- Cancel bookings subject to policy rules
+Restrictions	- Cannot modify VIP-only bookings unless VIP
+- Cannot modify bookings after cutoff times
+Notes	Integrated into the Guest Dashboard role; separate designation for clarity in workflows
+
+6. Permissions Matrix
+Feature / Service	Standard Guest	VIP Guest	Dashboard User	Notifications Recipient
+Room Booking	✅	✅	✅	✅
+Restaurant Booking	✅	✅	✅	✅
+Nightclub Booking	✅ (regular)	✅ (VIP & regular)	✅	✅
+Rooftop Bar	✅ (regular)	✅ (VIP & regular)	✅	✅
+Swimming Pool	✅	✅ (priority slots)	✅	✅
+Laundry Services	✅	✅ (priority slots)	✅	✅
+Barber & Salon	✅	✅ (priority slots)	✅	✅
+Dashboard Access	✅	✅	✅	❌
+Notifications	✅	✅	✅	✅
+VIP Promotions	❌	✅	❌	✅
+
+7. Background Considerations
+•	VIP differentiation enhances the guest experience by providing exclusive access and priority services. 
+•	Standard guests enjoy all general services without VIP benefits. 
+•	Permissions enforce security, privacy, and operational control, ensuring guests see only what they are eligible for. 
+•	Roles are modular to support future extensions such as loyalty tiers, staff roles, or event organizers. 
+8. Deliverables for User Roles & Permissions Section
+Section	Deliverable	Notes
+Roles Definition	All user roles with descriptions	Include standard, VIP, dashboard, notifications, service modifier
+Permissions	Feature-specific access and restrictions	Refer to matrix for clarity
+Restrictions	Role limitations	Ensure VIP-only content is protected
+Matrix	Permissions comparison table	Quick reference for development and QA
+Notes	Future enhancements	Loyalty programs, multi-tier VIP, staff roles
+
+✅ Summary:
+The User Roles & Permissions document defines who can access what within the Mofel Royale app. It ensures security, controlled access, and VIP differentiation, providing a reference for implementation, QA, and future scalability.
+
+ 
+🗂️ Mofel Royale App – Notifications & Communication Documentation
+1. Section Purpose
+Objective:
+•	To define all guest-facing notifications and communication processes within the Mofel Royale app. 
+•	To ensure timely, relevant, and consistent communication across all services and facilities. 
+•	To provide a reference for UI/UX design, development, and operational procedures. 
+Context:
+•	Mofel Royale offers a multi-facility experience with multiple guest interactions, including bookings, payments, and event participation. 
+•	Notifications and communications enhance guest satisfaction, engagement, and operational efficiency. 
+•	This documentation ensures all messages are properly triggered, formatted, and delivered via appropriate channels. 
+2. Scope
+In-Scope:
+•	Notifications for all guest interactions including bookings, payments, reservations, reminders, cancellations, and promotions. 
+•	Delivery channels: in-app, SMS, Email, and WhatsApp. 
+•	Content templates, personalization, and triggers for notifications. 
+•	Integration with the Guest Dashboard and workflow logic. 
+Out-of-Scope:
+•	Staff or administrative notifications beyond guest-facing communications. 
+•	Marketing campaigns outside app-driven communications. 
+•	Analytics reporting of notification effectiveness (future enhancement). 
+3. Objectives
+1.	Define all notification types and triggers. 
+2.	Specify content templates and personalization rules. 
+3.	Ensure notifications are aligned with workflows, functional specifications, and guest journey stages. 
+4.	Provide a framework for multi-channel delivery. 
+5.	Support VIP differentiation in notifications and promotions. 
+4. Background Information
+•	Mofel Royale guests interact with multiple facilities: rooms, restaurant, rooftop bar, nightclub, pool, laundry, barber/salon, and parking. 
+•	Notifications are critical touchpoints that improve the guest experience, reduce missed bookings, and promote engagement. 
+•	Proper structuring of notifications ensures relevance, personalization, and operational clarity. 
+•	Notifications must respect guest preferences and opt-in regulations. 
+5. Notification Types and Workflows
+5.1 Booking Confirmations
+Element	Specification
+Trigger	Completion of booking for rooms, restaurant, bar, nightclub, pool, laundry, barber/salon
+Channels	In-app, SMS, Email, WhatsApp
+Content	Booking details: date, time, service, booking ID, payment status
+Personalization	Guest name, VIP/regular status, optional add-ons
+Workflow	System generates confirmation → sends via all opted-in channels → logs notification in dashboard
+Notes	Essential for all bookings; VIP guests may receive enhanced formatting or branding
+
+5.2 Payment Confirmations
+Element	Specification
+Trigger	Successful payment for any service or booking
+Channels	In-app, Email, SMS
+Content	Amount, service booked, transaction ID, date, guest name
+Personalization	VIP status, currency preference
+Workflow	Payment gateway triggers confirmation → app sends notification → dashboard updated
+Notes	Include digital receipt and invoicing link
+
+5.3 Booking Reminders
+Element	Specification
+Trigger	Approaching booking time (customizable: 24 hrs, 12 hrs, 1 hr)
+Channels	In-app, SMS, WhatsApp
+Content	Reminder of service type, date, time, and location
+Personalization	Guest name, VIP notes, add-ons included
+Workflow	Workflow scheduler checks upcoming bookings → triggers notification → logs in dashboard
+Notes	Helps reduce no-shows and late arrivals
+
+5.4 Cancellations and Modifications
+Element	Specification
+Trigger	Guest cancels or modifies a booking
+Channels	In-app, Email, SMS
+Content	Updated booking details, cancellation confirmation, refund information if applicable
+Personalization	Guest name, affected services, VIP notes
+Workflow	System detects change → triggers notification → updates dashboard and logs
+Notes	Include policy reference (e.g., cut-off times, partial refunds)
+
+5.5 VIP Promotions & Announcements
+Element	Specification
+Trigger	New VIP offers, event announcements, or exclusive packages
+Channels	In-app, Email, WhatsApp
+Content	Offer details, event dates, special packages, call-to-action
+Personalization	VIP guest name, past preferences, service history
+Workflow	Marketing/admin triggers campaign → app sends notifications → guest sees promotion in dashboard
+Notes	Only for VIP guests; standard guests do not receive these notifications
+
+5.6 Post-Stay Feedback Requests
+Element	Specification
+Trigger	Completion of stay or service use (room checkout, restaurant visit, event attendance)
+Channels	In-app, Email
+Content	Feedback form link, rating request, optional comments
+Personalization	Guest name, service used, date of use
+Workflow	System triggers feedback request → logs submission → dashboard records response
+Notes	Supports continuous service improvement and loyalty programs
+
+5.7 System Alerts
+Element	Specification
+Trigger	Operational messages such as maintenance, pool closure, or schedule changes
+Channels	In-app, Email
+Content	Alert details, affected facilities, alternative options
+Personalization	Guest name optional, include VIP notices if relevant
+Workflow	Admin triggers alert → app distributes → logs in dashboard
+Notes	Time-sensitive; requires immediate delivery to affected users
+
+5.8 Custom Event Invitations
+Element	Specification
+Trigger	Special events like theme nights, exclusive VIP gatherings
+Channels	In-app, Email, WhatsApp
+Content	Event details, RSVP link, booking instructions
+Personalization	Guest name, VIP/regular designation, optional preferences
+Workflow	Admin schedules invitation → app sends → logs response → updates dashboard
+Notes	Used to drive engagement and repeat visits
+
+6. Notification Management
+Key Principles:
+1.	Opt-In Control – Guests must opt-in for Email, SMS, or WhatsApp channels. 
+2.	Personalization – All notifications include guest-specific information (name, service, VIP status). 
+3.	Consistency – Notifications mirror app content and functional specifications. 
+4.	Delivery Logging – All notifications are logged for auditing and troubleshooting. 
+5.	Timing & Frequency – Avoid excessive messages; schedule reminders strategically. 
+7. Notification Content Templates
+Type	Template Example
+Booking Confirmation	“Hello [Guest Name], your [Service] booking at Mofel Royale is confirmed for [Date] at [Time]. Booking ID: [ID].”
+Payment Confirmation	“Payment of [Amount] for [Service] has been successfully processed. Transaction ID: [TXN_ID]. Thank you for choosing Mofel Royale.”
+Reminder	“Reminder: Your [Service] is scheduled for [Date] at [Time]. We look forward to welcoming you.”
+VIP Promotion	“Exclusive for VIPs: Enjoy our [Offer/Event] on [Date]. Reserve your spot now!”
+Feedback Request	“Thank you for your visit! Please share your experience with us for [Service]. Link: [Feedback_Link]”
+System Alert	“Notice: [Facility] will be closed on [Date] due to [Reason]. We apologize for any inconvenience.”
+
+8. Background Considerations
+•	Notifications improve guest engagement and operational efficiency. 
+•	Differentiating VIP vs Standard guest communications enhances personalization. 
+•	Proper timing and delivery reduce missed bookings, improve satisfaction, and drive repeat visits. 
+•	Notification workflows integrate Guest Journey, Functional Specifications, and Workflows. 
+9. Deliverables for Notifications & Communication Section
+Section	Deliverable	Notes
+Notification Types	Booking confirmations, payments, reminders, VIP promotions, feedback, alerts, event invites	Full list mapped to triggers
+Triggers	Event-based or workflow-based triggers for notifications	Linked to guest actions and workflows
+Channels	In-app, SMS, Email, WhatsApp	Must respect opt-in preferences
+Content Templates	Predefined message formats with placeholders	Includes personalization for guest name, service, VIP status
+Workflow Integration	Step-by-step notification triggers	Connects with dashboard, booking system, and functional logic
+Logging & Management	Tracking of sent, received, and read notifications	Required for auditing and troubleshooting
+
+✅ Summary:
+The Notifications & Communication document defines all guest-facing communications, their triggers, channels, content, and workflows. It ensures timely, personalized, and secure messaging, aligned with Mofel Royale’s services and guest experience, supporting both Standard and VIP guests.
+
+ 
+🗂️ Mofel Royale App – Optional / Future Enhancements Documentation
+1. Section Purpose
+Objective:
+•	To define and document all advanced features and enhancements beyond the core functionality of the Mofel Royale app. 
+•	To ensure that VIP services, loyalty programs, personalized recommendations, and advanced user experiences are fully integrated into the system. 
+•	To provide a blueprint for a fully feature-rich, extensible system that is production-ready from day one. 
+Context:
+•	Mofel Royale offers a luxury, multi-facility guest experience with room bookings, dining, entertainment, wellness, and ancillary services. 
+•	While the core app covers basic guest interactions, this section enhances user engagement, personalization, and loyalty, creating a competitive, premium experience. 
+•	Treating these enhancements as fully integrated ensures that all services work seamlessly together, without requiring future retrofits. 
+2. Scope
+In-Scope (Integrated Enhancements):
+1.	Personalized Recommendations – Suggest rooms, services, events, or packages based on guest preferences and past behavior. 
+2.	Loyalty and Rewards Program – Points accumulation, tiered benefits, and redemption for services. 
+3.	Dynamic Promotions & Discounts – Personalized offers, time-limited deals, VIP-exclusive packages. 
+4.	Multilingual Support – Full translation of app content and notifications for international guests. 
+5.	Guest Reviews & Ratings – Ratings and feedback system for rooms, restaurants, events, and services. 
+6.	Interactive Event Calendar – Visual, filterable interface for browsing and booking events across all facilities. 
+7.	VIP Concierge Assistance – Direct in-app support and requests for VIP guests, including priority service scheduling. 
+8.	Advanced Dashboard Analytics for Guests – Insights into past bookings, spend, and loyalty points. 
+Out-of-Scope:
+•	Administrative or operational management enhancements (these remain in future operational management documentation). 
+3. Objectives
+1.	Fully integrate all advanced features into the core Mofel Royale app. 
+2.	Enhance guest engagement, loyalty, and personalization. 
+3.	Provide premium experiences for VIP guests without affecting standard guest usability. 
+4.	Ensure that all enhancements are interconnected with core workflows, notifications, and dashboards. 
+5.	Future-proof the system to allow scalable expansion of services, loyalty programs, and promotional campaigns. 
+4. Background Information
+•	Guest expectations for luxury experiences now include personalized services, loyalty incentives, and advanced notifications. 
+•	Integrating these features avoids fragmented guest experiences and ensures one cohesive, highly functional system. 
+•	Each enhancement leverages data from the Guest Dashboard, bookings, preferences, and past behaviors, ensuring relevance and engagement. 
+•	VIP and standard guests are supported concurrently, ensuring tiered benefits and controlled access. 
+5. Integrated Enhancements Specifications
+5.1 Personalized Recommendations
+Element	Specification
+Feature	Suggest rooms, events, services, and packages tailored to guest history and preferences
+Inputs	Guest booking history, service usage, VIP status, past ratings
+Outputs	Recommendation cards on dashboard, personalized notifications
+Workflow	Data analysis → generate recommendations → display in dashboard and notifications → track engagement
+Notes	Improves engagement and cross-selling of services
+
+5.2 Loyalty and Rewards Program
+Element	Specification
+Feature	Points-based loyalty program for repeat guests
+Inputs	Guest bookings, service usage, VIP upgrades
+Outputs	Accumulated points, tiered membership levels, redeemable rewards
+Workflow	Track points → update guest dashboard → send notifications on milestones and redemption opportunities
+Notes	Rewards can be redeemed for room upgrades, VIP packages, or dining credits
+
+5.3 Dynamic Promotions & Discounts
+Element	Specification
+Feature	Personalized promotions and discounts based on guest behavior and VIP status
+Inputs	Guest preferences, booking history, VIP status, seasonal promotions
+Outputs	In-app promotional banners, notifications, discount codes
+Workflow	System selects eligible promotions → sends notifications → dashboard updates available offers
+Notes	Includes VIP-exclusive deals and early access to events
+
+5.4 Multilingual Support
+Element	Specification
+Feature	Full app translation for global guests, including interface, notifications, content, and booking forms
+Inputs	Guest language preference (selected at account creation, login, or settings)
+Outputs	All app text, notifications, service descriptions, menus, booking forms, and feedback forms displayed in selected language
+Supported Languages	- English (default)
+- Swahili (local language)
+- French
+- Spanish
+- German
+- Mandarin Chinese
+- Arabic
+- Portuguese
+- Hindi
+- Russian
+Workflow	1. Guest selects preferred language → 2. System loads localized content → 3. Notifications, dashboards, and content dynamically displayed in selected language → 4. Guest can change preference anytime in settings
+Personalization	Language preference retained across devices and bookings; VIP notifications and content are also localized
+Notes	Supports global accessibility, improves user experience for international guests, and ensures all features—including VIP concierge, notifications, and loyalty programs—are fully usable in the selected language
+
+5.5 Guest Reviews & Ratings
+Element	Specification
+Feature	Guest feedback on rooms, restaurants, bars, events, and services
+Inputs	Guest rating (1-5 stars), written feedback, optional images
+Outputs	Aggregate ratings, public display for services, analytics for dashboard
+Workflow	Guest submits review → system validates and logs → updates service page and dashboard insights
+Notes	Feedback informs future recommendations and VIP promotions
+
+5.6 Interactive Event Calendar
+Element	Specification
+Feature	Visual calendar of events across all facilities with filtering and booking options
+Inputs	Guest preferences, event type, date range, VIP access
+Outputs	Calendar view, clickable events for booking, integrated notifications
+Workflow	System fetches upcoming events → applies filters → allows booking → sends confirmation notifications
+Notes	Highlights VIP events and special offers
+
+5.7 VIP Concierge Assistance
+Element	Specification
+Feature	Direct in-app support for VIP guests to request services or special arrangements
+Inputs	Guest request type, date/time, facility or service involved
+Outputs	Confirmation, scheduling, or follow-up message
+Workflow	VIP submits request → system routes to concierge → confirmation sent → dashboard logs request
+Notes	Priority response guaranteed for VIP guests, integrated with workflows for pool, barber/salon, and restaurant
+
+5.8 Advanced Dashboard Analytics for Guests
+Element	Specification
+Feature	Insights into past bookings, spending patterns, loyalty points, and personalized recommendations
+Inputs	Guest booking history, payment history, loyalty data
+Outputs	Dashboard charts, graphs, points balance, trend insights
+Workflow	Data aggregation → analytics generation → dashboard visualization → notifications for milestones
+Notes	Enhances guest awareness and encourages repeat bookings or loyalty engagement
+
+6. Background Considerations
+•	Treating enhancements as fully implemented ensures the system is feature-complete at launch. 
+•	Integration across notifications, workflows, dashboards, and guest journey ensures seamless guest experience. 
+•	Enhancements increase engagement, VIP value, loyalty retention, and revenue opportunities. 
+•	All features are modular and scalable for future expansion (additional languages, loyalty tiers, or concierge capabilities). 
+7. Deliverables for Optional / Future Enhancements Section
+Section	Deliverable	Notes
+Enhancement Specification	Detailed description of all advanced features	Includes personalization, loyalty, VIP services
+Inputs & Outputs	Data required and results produced	Linked to workflows, guest dashboard, and notifications
+Workflow Integration	Step-by-step processes for each enhancement	Fully implemented and operational
+Notifications & Alerts	Communication triggers for each feature	Integrated with VIP, loyalty, and recommendation systems
+Dashboard & Analytics	Guest-facing insights and metrics	Tracks engagement, points, and recommendations
+Multilingual & Accessibility	Language and usability support	Ensures global accessibility and premium experience
+Integration Notes	Cross-feature dependencies	Ensures seamless operation with core app functionality
+
+✅ Summary:
+The Optional / Future Enhancements section transforms Mofel Royale’s app into a fully-featured, luxury guest experience platform, integrating VIP services, loyalty programs, personalized recommendations, multilingual support, and analytics. All features are operational, interconnected, and scalable, forming a complete production-ready system.
+
+ 
+🗂️ Mofel Royale App – Content Hierarchy & Navigation Documentation
+1. Section Purpose
+Objective:
+•	To define the organization of all app content and features for the Mofel Royale guest-facing application. 
+•	To ensure intuitive navigation, seamless access to services, and consistency across devices. 
+•	To provide a reference for UI/UX design, content management, and workflow integration. 
+Context:
+•	Mofel Royale offers multiple services and facilities, including accommodation, dining, entertainment, wellness, and ancillary services. 
+•	A clear content hierarchy ensures guests can easily discover, book, and interact with all offerings. 
+•	Navigation must accommodate VIP differentiation, multilingual support, notifications, and future enhancements. 
+2. Scope
+In-Scope:
+•	Structural organization of all app content (services, rooms, events, amenities, add-ons). 
+•	Navigation flow for guest journeys, dashboards, and notifications. 
+•	Menu structure, feature categorization, and cross-linking between services. 
+•	Integration with workflows, functional specifications, and multilingual support. 
+Out-of-Scope:
+•	Administrative content management (covered in operational management documentation). 
+•	Backend system architecture (covered in technical implementation documentation). 
+3. Objectives
+1.	Define a logical, hierarchical structure for all app content. 
+2.	Enable easy navigation and feature discovery for guests. 
+3.	Ensure consistency across screens, dashboards, notifications, and workflows. 
+4.	Support VIP differentiation, multilingual content, and optional enhancements. 
+5.	Provide clear mapping for developers and designers to implement the UI and UX effectively. 
+4. Background Information
+•	Guests interact with a variety of facilities: accommodation, dining, rooftop bar, nightclub, swimming pool, laundry, barber/salon, and parking. 
+•	The app integrates advanced features: loyalty programs, recommendations, VIP concierge, multilingual support, notifications, and analytics. 
+•	A well-structured content hierarchy ensures ease of navigation, improved guest engagement, and higher booking conversion. 
+•	Navigation must be flexible to accommodate future enhancements without disrupting user experience. 
+5. Content Hierarchy
+5.1 Top-Level Navigation
+Menu / Section	Description
+Home / Dashboard	Central hub showing personalized greetings, upcoming bookings, notifications, and recommendations
+Accommodation	Room booking and availability for Standard, Deluxe, Executive categories
+Dining & Restaurant	Restaurant reservations, menus, special offers, and VIP tables
+Nightlife & Events	Nightclub events, rooftop bar bookings, VIP packages, and interactive event calendar
+Leisure & Wellness	Swimming pool booking, barber & salon services, spa/optional services
+Services	Laundry, parking reservations, concierge requests, special requests
+Offers & Loyalty	Dynamic promotions, loyalty points, rewards program, VIP-only deals
+Notifications & Alerts	All app notifications, reminders, system alerts, and messages
+Feedback & Reviews	Submit ratings and reviews for facilities and services
+Settings	Profile management, language selection, preferences, payment methods, and privacy settings
+Help & Support	FAQ, VIP concierge access, contact support, in-app chat
+
+5.2 Hierarchical Structure Example
+Home / Dashboard
+│
+├── Accommodation
+│   ├── Standard Room
+│   ├── Deluxe Room
+│   └── Executive Room
+│
+├── Dining & Restaurant
+│   ├── Restaurant Booking
+│   ├── Menu
+│   └── VIP Tables & Packages
+│
+├── Nightlife & Events
+│   ├── Nightclub Events
+│   ├── Rooftop Bar Booking
+│   └── VIP Experiences
+│
+├── Leisure & Wellness
+│   ├── Swimming Pool Booking
+│   ├── Barber & Salon Appointments
+│   └── Spa / Optional Wellness Services
+│
+├── Services
+│   ├── Laundry
+│   ├── Parking
+│   └── Concierge Requests
+│
+├── Offers & Loyalty
+│   ├── Loyalty Points Dashboard
+│   ├── Rewards Redemption
+│   └── Dynamic Promotions
+│
+├── Notifications & Alerts
+├── Feedback & Reviews
+├── Settings
+└── Help & Support
+
+5.3 Navigation Design Principles
+1.	Consistency – Menu labels, icons, and layout remain the same across screens and devices. 
+2.	Accessibility – Supports multilingual content and VIP personalization. 
+3.	Discoverability – Guests can find services quickly using menus, dashboards, search, and filters. 
+4.	Cross-Linking – Services are linked; e.g., booking a VIP table triggers recommendations and loyalty points integration. 
+5.	Priority for Frequent Actions – Quick access to bookings, upcoming events, and notifications on the dashboard. 
+6.	Responsive & Scalable – Layout adapts for mobile, tablet, and desktop; allows addition of future services. 
+5.4 Multi-Language & Personalization Integration
+•	Language Selection: Accessible from Settings or initial onboarding. All menu items, dashboards, notifications, and content adapt to selected language. 
+•	VIP Differentiation: VIP-specific features (VIP tables, concierge, promotions) are displayed prominently and only to eligible guests. 
+•	Personalized Recommendations: Integrated in Dashboard under Home; links directly to relevant services. 
+5.5 Search & Filtering Navigation
+•	Global Search Bar: Allows guest to search across rooms, services, events, and offers. 
+•	Filter Options: By date, availability, category, VIP eligibility, and promotions. 
+•	Integration: Search results link directly to booking workflows or content pages. 
+5.6 Dashboard Navigation
+•	Central hub for guest access to: 
+o	Upcoming bookings (all facilities) 
+o	Loyalty points and rewards 
+o	Notifications and alerts 
+o	Personalized recommendations 
+o	Feedback submissions 
+•	Quick actions: modify/cancel bookings, request concierge assistance, view promotions. 
+6. Background Considerations
+•	A clear content hierarchy reduces cognitive load for guests, increasing satisfaction and usage. 
+•	VIP and standard guests see different content emphasis without changing overall navigation structure. 
+•	Multilingual support ensures international guests can fully interact with all content. 
+•	Dashboard and search functionalities aggregate all content for intuitive one-stop access. 
+•	Navigation structure is scalable, accommodating optional enhancements like loyalty tiers, additional events, or new services. 
+7. Deliverables for Content Hierarchy & Navigation Section
+Section	Deliverable	Notes
+Top-Level Menu	Structured menu items for all app features	Includes all facilities, services, loyalty, and settings
+Hierarchical Mapping	Diagram/tree of content and feature relationships	Links dashboards, workflows, and VIP services
+Dashboard Design	Central access point for bookings, recommendations, and notifications	Supports personalization and VIP prioritization
+Search & Filters	Cross-service search and filtering navigation	Integrated with all content and features
+Multi-Language Integration	Navigation adapts to guest-selected language	Includes all notifications and dashboard content
+VIP / Personalization	Features and content displayed according to guest role	VIP-specific items highlighted and prioritized
+Notes on Scalability	Future content additions and enhancements	Navigation structure supports seamless integration
+
+✅ Summary:
+The Content Hierarchy & Navigation document defines how all Mofel Royale app content is organized and accessed, ensuring intuitive guest experience, VIP differentiation, multilingual support, and future scalability. It serves as the foundation for UI/UX design, dashboard layout, and workflow integration, allowing guests to discover, book, and interact with all facilities and services efficiently.
+
+ 
+🗂️ Mofel Royale App – Micro-Interaction Notes Documentation
+1. Section Purpose
+Objective:
+•	To define all micro-interactions within the Mofel Royale app that provide immediate feedback, guidance, or engagement cues to the guest. 
+•	To ensure intuitive, responsive, and satisfying user experiences. 
+•	To provide a reference for UI/UX designers and developers for consistent implementation across devices. 
+Context:
+•	Micro-interactions are small, targeted interactions that occur when guests engage with the app: tapping buttons, completing forms, making bookings, or interacting with dashboards. 
+•	They enhance usability, clarity, and delight, making the app feel responsive, intuitive, and premium. 
+•	For a luxury property like Mofel Royale, attention to micro-interactions improves guest perception and satisfaction. 
+2. Scope
+In-Scope:
+•	All guest-facing micro-interactions, including: 
+o	Buttons, toggles, and form submissions 
+o	Booking confirmations, cancellations, and modifications 
+o	Dashboard updates (loyalty points, upcoming bookings) 
+o	Notifications and alerts 
+o	VIP-specific interactions (priority booking feedback, concierge requests) 
+o	Search and filter interactions 
+o	Language and settings adjustments 
+Out-of-Scope:
+•	Backend operational micro-interactions (server-side processes) 
+•	Administrative or staff-facing app micro-interactions 
+3. Objectives
+1.	Define all interactive feedback points in the guest app. 
+2.	Ensure visual, haptic, or auditory cues provide confirmation of guest actions. 
+3.	Maintain consistency across devices, platforms, and languages. 
+4.	Enhance VIP differentiation, where feedback may be more visually or interactively engaging. 
+5.	Provide a reference for UI/UX, QA, and development teams. 
+4. Background Information
+•	Micro-interactions support the guest journey by providing feedback, guidance, and emotional engagement. 
+•	For luxury services, these interactions signal attention to detail, reliability, and premium experience. 
+•	Effective micro-interactions reduce errors, increase task completion, and enhance guest delight. 
+•	They are integrated with workflows, notifications, and content hierarchy, ensuring guests always know the status of their actions. 
+5. Micro-Interaction Categories
+5.1 Booking & Reservation Feedback
+Interaction	Description	Feedback Type
+Booking Success	Confirmation animation when booking completes	Visual: checkmark animation, green highlight
+Haptic: subtle vibration
+Text: “Booking Confirmed”
+Booking Failure	Error feedback if booking cannot be completed	Visual: shake animation, red highlight
+Text: error message with solution suggestion
+Modify / Cancel Booking	Real-time update feedback after modifications	Visual: subtle animation on updated booking
+Notification: confirmation sent
+VIP Upgrade Applied	Highlight applied VIP package	Visual: glowing badge animation, celebratory micro-animation
+
+5.2 Dashboard Interactions
+Interaction	Description	Feedback Type
+Loyalty Points Update	Points earned or redeemed	Visual: point counter animation, celebratory sparkle
+Haptic: subtle vibration
+Upcoming Booking Highlight	Dashboard displays next booking	Visual: pulse animation on the upcoming booking card
+Personalized Recommendations	Recommendation cards appear	Visual: smooth slide-in animation with hover/tap effect
+Notification Badge	New notification received	Visual: badge count animation with fade-in/fade-out
+
+5.3 Form & Input Interactions
+Interaction	Description	Feedback Type
+Input Validation	Field errors or successful validation	Visual: red/green highlights, shake animation for error
+Password Entry	Secure feedback	Visual: masked input, subtle animation on character entry
+Language Change	Switching app language	Visual: smooth transition of interface text and icons
+Payment Entry	Card input validated in real-time	Visual: card icon highlight, checkmark on valid entry
+
+5.4 Navigation & Menu Interactions
+Interaction	Description	Feedback Type
+Menu Selection	Guest selects a menu item	Visual: highlight animation, ripple effect
+Haptic: subtle vibration on mobile
+Tab Switching	Switching between dashboard tabs	Visual: smooth slide or fade animation
+Search / Filter Applied	Search or filter triggers results	Visual: animated results loading, filter icon highlight
+Scroll-to-Top	Scroll back to top	Visual: smooth scroll animation
+
+5.5 Notifications & Alerts
+Interaction	Description	Feedback Type
+New Notification Received	Visual badge or pop-up	Visual: bounce/fade-in badge
+Haptic: vibration for mobile
+Text: summary of notification
+Reminder Pop-up	Booking or service reminder	Visual: slide-in banner animation
+VIP Alert	VIP-specific notifications	Visual: glowing highlight, special color scheme, celebratory animation
+
+5.6 Miscellaneous Micro-Interactions
+Interaction	Description	Feedback Type
+Concierge Request Sent	VIP guest submits request	Visual: subtle animation confirming request
+Haptic: confirmation vibration
+Feedback Submission	Guest submits review	Visual: “Thank you” animation or confetti effect
+Error Handling	Network failure or server error	Visual: shake, fade-out/fade-in retry suggestion
+Loading / Processing	App performing background action	Visual: spinner or progress bar, smooth transitions
+
+6. Background Considerations
+•	Micro-interactions should be non-intrusive but noticeable, enhancing guest delight without causing frustration. 
+•	Interactions must support multilingual content, ensuring visual cues are consistent with localized text. 
+•	VIP guests may experience enhanced micro-interactions (glowing badges, celebratory animations) for premium feel. 
+•	All micro-interactions integrate with workflows, notifications, dashboard updates, and content hierarchy, ensuring guests always have real-time feedback. 
+•	Haptic and auditory feedback should be subtle, optional, and consistent across devices. 
+7. Deliverables for Micro-Interaction Notes Section
+Section	Deliverable	Notes
+Interaction List	Comprehensive catalog of all micro-interactions	Cover bookings, dashboard, forms, navigation, notifications
+Feedback Types	Visual, haptic, auditory cues	Include animations, vibrations, sounds, and messages
+Integration Notes	How micro-interactions tie to workflows and notifications	Ensure all micro-interactions are consistent across VIP/standard users
+Localization	Adapt micro-interactions to multiple languages	Text-based cues and feedback animations respect selected language
+VIP Differentiation	Enhanced interactions for VIP users	Highlight special animations, celebratory effects, and feedback cues
+UX Guidelines	Implementation standards for consistency	Timing, color schemes, animation speed, and accessibility compliance
+
+✅ Summary:
+The Micro-Interaction Notes document defines all small but critical feedback mechanisms in the Mofel Royale app, ensuring responsive, intuitive, and delightful experiences for both standard and VIP guests. It integrates with dashboards, notifications, workflows, and content hierarchy, reinforcing the luxury, premium quality, and usability of the app.
+
+ 
+🗂️ Mofel Royale App – Policy & Rules Documentation
+1. Section Purpose
+Objective:
+•	To define all policies, rules, and regulations governing the use of the Mofel Royale app and guest interactions with the property. 
+•	To ensure clarity, transparency, and legal compliance for both guests and the property management. 
+•	To provide a reference for development, operational management, guest communication, and notifications. 
+Context:
+•	Mofel Royale offers a multi-facility luxury experience encompassing accommodation, dining, entertainment, wellness, and ancillary services. 
+•	Guests interact with the property through the app for bookings, notifications, and service requests. 
+•	Policies and rules ensure fair usage, safety, VIP prioritization, and service integrity while protecting both guests and the property. 
+2. Scope
+In-Scope:
+•	Guest conduct and property usage rules 
+•	Booking, modification, and cancellation policies 
+•	Payment, refunds, and loyalty/rewards terms 
+•	VIP service rules and privileges 
+•	Notifications, communication, and data privacy rules 
+•	Multilingual content compliance and accessibility considerations 
+•	Integration with workflows, dashboard interactions, and notifications 
+Out-of-Scope:
+•	Internal staff operational rules and HR policies 
+•	Vendor or supplier agreements 
+3. Objectives
+1.	Ensure guest awareness of rules and policies through the app. 
+2.	Define booking, cancellation, and payment rules to reduce disputes. 
+3.	Provide VIP-specific guidelines for exclusive services. 
+4.	Ensure consistency across dashboards, notifications, and multilingual content. 
+5.	Support operational reliability, safety, and compliance with legal regulations. 
+6.	Serve as a reference for app development, QA, and customer support. 
+4. Background Information
+•	Mofel Royale serves standard and VIP guests across multiple facilities, including rooms, restaurant, rooftop bar, nightclub, pool, barber/salon, and laundry. 
+•	Rules and policies protect guests and the property while ensuring seamless interactions and premium service delivery. 
+•	The app acts as a primary communication channel for policies, providing confirmations, reminders, and feedback channels that reflect these rules. 
+•	Multilingual support ensures that all guests understand policies in their preferred language. 
+5. Policy Categories and Specifications
+5.1 General Guest Conduct
+Policy	Specification
+Respectful Behavior	Guests must conduct themselves respectfully towards staff, other guests, and property facilities
+Facility Usage	Guests must follow posted facility rules (pool safety, bar/lounge capacity, parking regulations)
+Safety & Security	No hazardous or illegal activity; guests must report incidents promptly
+VIP Privileges	VIP areas and services are restricted to eligible guests only; misuse may result in revocation
+Noise & Disturbance	Adherence to quiet hours and club/lounge guidelines
+
+5.2 Booking Policies
+Policy	Specification
+Booking Confirmation	All bookings require confirmation through the app; instant booking for rooms/services subject to availability
+Booking Modifications	Guests may modify bookings within specified cut-off times; VIP guests have priority modifications
+Booking Cancellation	Standard guests: cancellation allowed up to 24 hours before service; VIP guests: flexible cancellation policies
+No-Shows	No-show penalties apply per service; VIP guests have reduced/no penalty for certain services
+Group Bookings	Special rules for group bookings; may require advance approval or deposit
+
+5.3 Payment & Refund Policies
+Policy	Specification
+Payment Methods	Acceptable methods include credit/debit card, mobile money, and in-app wallet
+Payment Timing	Rooms: partial or full prepayment; other services: prepayment or on-site payment options
+Refunds	Subject to booking type, cut-off time, and cancellation policy; VIP bookings may receive enhanced refund flexibility
+Loyalty Redemption	Rewards points can be redeemed according to specified rules; points expire if account inactive
+
+5.4 VIP Services & Privileges
+Policy	Specification
+VIP Access	Only guests with VIP booking status or packages may access VIP lounges, bars, and services
+VIP Concierge	Priority assistance available through app; non-VIP guests cannot access concierge services
+VIP Events	Access restricted to VIP-designated events; bookings subject to verification and limits
+VIP Modifications	VIP guests may modify bookings beyond standard cut-off limits, subject to availability
+
+5.5 Notifications & Communication Policies
+Policy	Specification
+Opt-In Requirement	Guests must opt-in for in-app, SMS, email, or WhatsApp notifications
+Content Accuracy	Notifications reflect real-time booking status, cancellations, reminders, and promotions
+VIP Alerts	VIP guests receive exclusive notifications for events, promotions, and personalized offers
+Multilingual Compliance	All notifications available in guest’s selected language
+
+5.6 Privacy & Data Policies
+Policy	Specification
+Personal Data	Collected data includes guest profile, booking history, payment details, and preferences
+Data Usage	Data used for bookings, personalized recommendations, loyalty points, and notifications
+Data Sharing	Guest data not shared with third parties without consent, except for operational purposes (e.g., payment processing)
+Retention	Data retained according to legal requirements and loyalty program policies
+Security	Secure storage, encrypted transmission, and role-based access controls applied
+
+5.7 Multilingual & Accessibility Compliance
+Policy	Specification
+Language Availability	Policies, notifications, and app content translated into supported languages: English, Swahili, French, Spanish, German, Mandarin Chinese, Arabic, Portuguese, Hindi, Russian
+Accessibility	App navigation, micro-interactions, and content adhere to accessibility standards (color contrast, readable fonts, haptic feedback for confirmation)
+
+5.8 Feedback & Dispute Policies
+Policy	Specification
+Feedback Submission	Guests can submit reviews and ratings for all services via the app
+Dispute Resolution	Disputes over bookings, payments, or service quality handled through in-app support; VIP guests receive priority resolution
+Response Time	Standard guest queries: within 48 hours; VIP guest queries: within 12 hours
+
+6. Background Considerations
+•	Clear policies reduce guest misunderstandings, booking disputes, and operational inefficiencies. 
+•	VIP and standard guests are treated differently only where service eligibility or privilege rules apply. 
+•	Policies integrate with micro-interactions, dashboards, notifications, and multilingual content, ensuring transparent communication of rules at every guest touchpoint. 
+•	Multilingual support ensures all guests understand rules and expectations, reducing liability and enhancing trust. 
+7. Deliverables for Policy & Rules Documentation Section
+Section	Deliverable	Notes
+Guest Conduct	Rules governing behavior, safety, and facility usage	Includes VIP-specific privileges
+Booking & Cancellation	Rules for creating, modifying, and canceling bookings	Cut-off times, penalties, VIP flexibility
+Payment & Refund	Payment methods, timing, refunds, loyalty redemption	VIP refund flexibility included
+VIP Services	Access, concierge, events, modification rules	Clearly differentiated from standard guests
+Notifications & Communication	Rules for notifications, opt-in, content accuracy	Multilingual compliance included
+Privacy & Data	Guest data collection, use, sharing, retention, security	Legal compliance and operational clarity
+Feedback & Dispute Resolution	Guest feedback mechanisms and dispute management	Priority rules for VIP guests
+Multilingual & Accessibility	Compliance with language support and accessibility standards	Includes all supported languages
+
+✅ Summary:
+The Policy & Rules Documentation defines all guest-facing rules, booking and payment policies, VIP privileges, communication and data usage rules, ensuring clarity, transparency, legal compliance, and consistent guest experience. Integration with dashboards, notifications, micro-interactions, and multilingual content ensures policies are communicated clearly at every touchpoint.
+
+ 
+🗂️ Mofel Royale App – Advanced Accessibility Features Documentation
+1. Section Purpose
+Objective:
+•	To define all accessibility features that make the Mofel Royale app usable by guests with diverse abilities, including visual, auditory, motor, and cognitive accessibility. 
+•	To ensure compliance with international accessibility standards, such as WCAG 2.1 and relevant local guidelines. 
+•	To enhance guest experience and satisfaction, providing equal access to all services, bookings, and information. 
+Context:
+•	Guests include those with visual impairments, hearing impairments, limited mobility, or cognitive challenges. 
+•	Luxury service experience requires that accessibility features do not compromise visual appeal, usability, or VIP differentiation. 
+•	Accessibility is integrated into customer-facing features: dashboards, bookings, notifications, loyalty programs, VIP experiences, and micro-interactions. 
+2. Scope
+In-Scope:
+•	All guest-facing app interfaces and features. 
+•	Multilingual support combined with accessibility. 
+•	Dashboard navigation, search and filters, booking flows, notifications, VIP features. 
+•	Micro-interactions and feedback mechanisms adapted for accessibility. 
+•	Guest support interactions (chat, feedback forms). 
+Out-of-Scope:
+•	Staff-facing operational systems (though accessibility may be considered for internal staff in separate documentation). 
+•	Physical accessibility of the property (covered by facility management, not app). 
+3. Objectives
+1.	Provide visual, auditory, and interaction support for guests with disabilities. 
+2.	Enable customizable accessibility options (contrast, font size, screen reader compatibility). 
+3.	Ensure all app workflows, micro-interactions, and notifications are accessible. 
+4.	Maintain consistency with multilingual content. 
+5.	Integrate accessibility without disrupting VIP or standard guest experiences. 
+6.	Serve as a reference for UI/UX designers, developers, QA testers, and compliance officers. 
+4. Background Information
+•	Accessibility ensures inclusive luxury experiences and demonstrates social responsibility and regulatory compliance. 
+•	The app must support both static content (menus, descriptions) and dynamic content (notifications, dashboards, forms). 
+•	Many guests may rely on assistive technologies such as screen readers, voice commands, or alternative input devices. 
+•	Accessibility features must work seamlessly with micro-interactions, notifications, and VIP differentiations. 
+5. Accessibility Features
+5.1 Visual Accessibility
+Feature	Description	Implementation Notes
+High-Contrast Mode	Improves readability for low-vision users	Toggle in settings; affects all screens and menus
+Adjustable Font Sizes	Scalable fonts across app	User preference retained per account
+Color Blind Mode	Differentiates colors for common types of color blindness	Applies to dashboards, notifications, and micro-interactions
+Screen Reader Support	Full compatibility with iOS VoiceOver, Android TalkBack	All content (rooms, menus, forms, notifications) labeled and descriptive
+Visual Focus Indicators	Highlight currently focused items during keyboard or assistive navigation	Applies to menus, forms, and dashboard components
+
+5.2 Auditory Accessibility
+Feature	Description	Implementation Notes
+Text-to-Speech Support	Converts app text to audio	Includes room descriptions, booking confirmations, notifications
+Closed Captioning	Captions for all video content, promotional clips, or instructional media	Multilingual captions included
+Audio Feedback	Optional sound cues for button clicks, successful actions, or errors	Can be toggled in settings; designed not to interfere with VIP or event experiences
+
+5.3 Motor & Interaction Accessibility
+Feature	Description	Implementation Notes
+Touch Target Optimization	Buttons and interactive elements sized for easy tap	Minimum 44px × 44px recommended
+Alternative Input Support	Supports voice commands, switch devices, or stylus input	Integrates with booking and navigation workflows
+Gesture Simplification	Optional simplified gestures for navigation	Ensures VIP or event interactions remain accessible
+Haptic Feedback	Optional vibration cues for actions	Can be toggled on/off; enhances micro-interactions without distraction
+
+5.4 Cognitive Accessibility
+Feature	Description	Implementation Notes
+Simplified Language Mode	Optional mode with concise, clear instructions	Works with multilingual support; toggled in settings
+Step-by-Step Guidance	Walkthroughs for booking, VIP concierge, and loyalty programs	Visual and auditory cues provided
+Consistent Layouts	Uniform design patterns across app	Reduces cognitive load; supports screen readers and focus indicators
+Error Prevention & Correction	Clear messages with suggested actions	Applies to booking forms, payments, and service requests
+
+5.5 Personalization & Persistence
+•	Accessibility settings are saved per guest account, applying to all devices. 
+•	Settings respect VIP differentiation while ensuring accessibility options are fully available. 
+•	Multilingual support integrates with accessibility features (e.g., screen reader reads text in selected language). 
+6. Background Considerations
+•	Accessibility enhances usability for all guests, not only those with disabilities. 
+•	Must be tested across devices, OS versions, and languages to ensure consistency. 
+•	Integrates with micro-interactions, notifications, dashboards, and booking workflows. 
+•	Supports regulatory compliance and demonstrates Mofel Royale’s commitment to inclusive luxury experiences. 
+7. Deliverables for Accessibility Documentation
+Section	Deliverable	Notes
+Visual Accessibility	High-contrast mode, adjustable fonts, screen reader support, focus indicators	Includes dashboards, menus, micro-interactions
+Auditory Accessibility	Text-to-speech, captions, audio feedback	Multilingual and optional per user
+Motor & Interaction Accessibility	Touch target sizing, alternative input, gesture simplification, haptic feedback	Integrated with all interactive workflows
+Cognitive Accessibility	Simplified language mode, step-by-step guidance, consistent layouts, error prevention	Supports bookings, VIP concierge, loyalty, and forms
+Personalization & Persistence	Accessibility settings stored per user, applied across devices	Compatible with VIP features and multilingual support
+Testing & Compliance	QA protocols for accessibility	WCAG 2.1 compliance, multilingual verification, device testing
+
+✅ Summary:
+The Advanced Accessibility Features section ensures that all guests, regardless of ability, can fully engage with Mofel Royale’s app. Features cover visual, auditory, motor, and cognitive accessibility, integrated with guest workflows, micro-interactions, multilingual content, and VIP personalization. Accessibility settings are persistent, customizable, and compliant with global standards, creating an inclusive luxury experience.
+
+ 
+🗂️ Mofel Royale App – Guest Security Features Documentation
+1. Section Purpose
+Objective:
+•	To define all security mechanisms and safeguards for guest accounts and interactions with the Mofel Royale app. 
+•	To protect guest information, financial transactions, VIP data, and access privileges. 
+•	To provide guidance for developers, QA teams, and operational staff to implement and monitor secure systems. 
+Context:
+•	Mofel Royale handles sensitive guest information: personal data, payment details, loyalty points, VIP status, and booking history. 
+•	Security is critical for trust, regulatory compliance, and prevention of fraud or unauthorized access. 
+•	Features must ensure convenience for guests while maintaining robust protection measures. 
+2. Scope
+In-Scope:
+•	Guest authentication, account protection, and session management. 
+•	Transaction and payment security within the app. 
+•	VIP-specific data access and privileged service protection. 
+•	Data privacy and encryption protocols. 
+•	Alerts and notifications for unusual or suspicious activity. 
+Out-of-Scope:
+•	Staff and operational system security (covered under backend security). 
+•	Physical security of the property (handled separately). 
+3. Objectives
+1.	Protect guest accounts from unauthorized access. 
+2.	Ensure all financial transactions are secure and tamper-proof. 
+3.	Safeguard VIP status, loyalty points, and sensitive guest preferences. 
+4.	Provide multi-factor authentication and biometric login options. 
+5.	Maintain compliance with local and international data protection regulations, such as the Kenya Data Protection Act and GDPR. 
+6.	Detect and alert guests of suspicious activity or potential security breaches. 
+7.	Integrate seamlessly with offline mode, notifications, and accessibility features. 
+4. Background Information
+•	Luxury services, VIP privileges, and loyalty programs make guest data highly sensitive. 
+•	Guest security is multi-layered, covering authentication, session management, encryption, fraud detection, and account monitoring. 
+•	Security features must not interfere with usability, micro-interactions, or offline access. 
+•	Integration with multilingual content, offline mode, and accessibility features ensures that security prompts and feedback are clear to all guests. 
+5. Guest Security Features
+5.1 Authentication & Account Access
+Feature	Description	Implementation Notes
+Username & Password	Standard account login	Enforce strong password rules and regular updates
+Multi-Factor Authentication (MFA)	Email, SMS, or authenticator app verification	Optional for standard guests; recommended for VIPs
+Biometric Login	Face ID or fingerprint for supported devices	Increases convenience and security
+Session Timeout	Automatic logout after inactivity	Protects against unauthorized access on shared devices
+Account Lockout	Temporary lockout after multiple failed login attempts	Mitigates brute-force attacks
+
+5.2 Payment & Transaction Security
+Feature	Description	Implementation Notes
+Encrypted Transactions	Payment data encrypted end-to-end	PCI DSS-compliant encryption
+Secure Payment Gateways	Trusted third-party payment processors	Multiple payment methods (cards, mobile money, in-app wallet)
+Transaction Confirmation	Real-time in-app and email/SMS confirmation	Includes booking details, amount, and loyalty points updates
+Fraud Detection	Monitoring of unusual payment activity	Alerts guests of suspicious transactions
+
+5.3 VIP & Sensitive Data Protection
+Feature	Description	Implementation Notes
+VIP Account Privileges	Access to VIP lounges, services, and promotions	Data access restricted to authorized staff and verified devices
+Loyalty & Points Security	Prevent unauthorized redemption or manipulation	Points changes tracked and auditable
+Sensitive Preferences	Dietary restrictions, personal concierge notes	Encrypted storage and restricted access
+
+5.4 Alerts & Monitoring
+Feature	Description	Implementation Notes
+Suspicious Login Alerts	Notification of logins from unknown devices or locations	Multi-channel: in-app, email, SMS
+Payment Alert Notifications	Unusual or high-value transactions flagged	Optional guest confirmation before processing
+VIP Activity Monitoring	Detect irregular VIP access or usage	Alerts operational staff and VIP concierge team
+
+5.5 Data Privacy & Encryption
+Feature	Description	Implementation Notes
+Data Encryption	All personal and financial data encrypted at rest and in transit	AES-256 for storage, TLS 1.2+ for transmission
+Local Device Security	Offline mode stores only cached necessary data with encryption	Prevents unauthorized data extraction
+Privacy Settings	Guest-controlled visibility of personal info	Guests can manage sharing preferences
+
+5.6 Guest Guidance & Education
+•	Clear instructions for password creation, MFA setup, and secure device usage. 
+•	Contextual warnings when sensitive operations are performed (e.g., large payments, VIP data updates). 
+•	Security micro-interactions for success, errors, and alerts, consistent with accessibility standards. 
+6. Background Considerations
+•	Guest security enhances trust and loyalty, especially for VIP clientele. 
+•	Security features must balance protection and usability, integrating with offline mode, accessibility, and multilingual support. 
+•	Monitoring and alerts must not compromise guest experience, while providing actionable guidance. 
+•	Audit logs of guest and staff actions are critical for compliance and fraud investigations. 
+7. Deliverables for Guest Security Features Documentation
+Section	Deliverable	Notes
+Authentication & Account Access	Username/password, MFA, biometrics, session timeout, account lockout	Includes VIP-specific considerations
+Payment & Transaction Security	Encrypted payments, secure gateways, transaction confirmations, fraud detection	PCI DSS-compliant
+VIP & Sensitive Data Protection	VIP privileges, loyalty points security, sensitive guest preferences	Restricted access and encryption
+Alerts & Monitoring	Suspicious login/payment alerts, VIP activity monitoring	Multi-channel notifications
+Data Privacy & Encryption	At rest/in transit encryption, local device security, privacy settings	Supports offline mode and multilingual
+Guest Guidance & Education	Security tips, contextual warnings, micro-interactions	Integrates with accessibility features
+Compliance & Audit	Regulatory compliance documentation, logging of sensitive operations	GDPR, Kenya Data Protection Act
+
+✅ Summary:
+The Guest Security Features section ensures Mofel Royale app guests can interact with the app safely, protecting accounts, payments, VIP privileges, and personal data. Features include authentication, encryption, monitoring, alerts, privacy controls, and guidance, integrated with offline mode, multilingual support, accessibility, and micro-interactions. This guarantees a secure, compliant, and seamless luxury guest experience.
+
+ 
+🗂️ Mofel Royale App – Offline Mode / Partial Offline Functionality Documentation
+1. Section Purpose
+Objective:
+•	To define the offline and partially offline functionality of the Mofel Royale app, ensuring essential guest services remain accessible during network interruptions. 
+•	To improve guest experience and operational reliability, especially in areas with poor mobile or Wi-Fi coverage. 
+•	To provide clear implementation guidelines for UI/UX, development, and QA teams. 
+Context:
+•	Guests may access the Mofel Royale app from areas of Mitunguu, Meru, or during travel, where connectivity can be unreliable. 
+•	Offline functionality ensures critical features such as bookings, loyalty points, notifications, and VIP services are still usable. 
+•	It complements micro-interactions, accessibility, and multilingual features, maintaining consistent guest experience. 
+2. Scope
+In-Scope:
+•	Guest-facing features that can function fully or partially without internet access. 
+•	Data caching, local storage, and synchronization with backend systems when connectivity is restored. 
+•	Offline notifications, booking review, loyalty point display, and event information access. 
+•	Integration with accessibility features and micro-interactions for offline usability. 
+Out-of-Scope:
+•	Real-time transactional operations that require live backend verification (e.g., new bookings requiring immediate payment authorization). 
+•	Administrative or staff-facing backend operations. 
+3. Objectives
+1.	Provide continuous access to essential guest services, even during network outages. 
+2.	Enable review and management of pre-existing bookings offline. 
+3.	Allow access to loyalty points, VIP status, facility information, and offline content. 
+4.	Ensure seamless synchronization when the network is restored, preventing data loss or conflicts. 
+5.	Support offline notifications and reminders, where feasible, using cached data. 
+6.	Maintain consistent experience across VIP and standard guests and multiple languages. 
+4. Background Information
+•	Offline functionality is essential for luxury service continuity, preventing frustration when network connectivity is unstable. 
+•	Critical operations like booking review, facility information, loyalty points, and offline notifications must remain accessible. 
+•	Synchronization mechanisms ensure offline actions are queued and applied to the backend once connectivity returns. 
+•	Offline micro-interactions and accessibility features maintain user engagement and usability. 
+5. Offline Functionality Features
+5.1 Offline Booking Access
+Feature	Description	Implementation Notes
+Cached Bookings	Previously confirmed bookings available offline	Display booking details, room information, and VIP privileges
+Booking History	Historical bookings viewable offline	Read-only access; no modifications without connectivity
+Offline Booking Notes	Guest can view special requests or concierge notes	Sync updates when online
+
+5.2 Offline Notifications & Reminders
+Feature	Description	Implementation Notes
+Cached Notifications	Previously received notifications accessible offline	Includes VIP alerts, event reminders, booking confirmations
+Offline Alerts	Reminders for upcoming bookings or services	Triggered locally on device using cached schedule data
+
+5.3 Offline Loyalty & Rewards Access
+Feature	Description	Implementation Notes
+Loyalty Points	Current points balance viewable offline	Local cache updated upon next synchronization
+VIP Status	Display of VIP tier and benefits	Supports offline micro-interactions and content highlighting
+Reward History	Past redemptions and points activity	Read-only access offline
+
+5.4 Offline Content Access
+Feature	Description	Implementation Notes
+Facility & Service Information	Menus, room descriptions, event schedules, VIP perks	Downloaded and cached for offline viewing
+Micro-Interaction Feedback	Basic offline animations and haptic feedback	No server dependency; maintains usability cues
+Multilingual Content	Offline translations of all cached content	Supports all selected languages including English, Swahili, French, Spanish, German, Mandarin, Arabic, Portuguese, Hindi, Russian
+
+5.5 Offline Interaction Limitations
+•	New bookings or payments: require internet connection to confirm and process. 
+•	Real-time availability or VIP updates: displayed from last cached data, may not reflect latest changes. 
+•	Dynamic promotions or live notifications: only updated once online. 
+5.6 Synchronization Mechanisms
+Feature	Description	Implementation Notes
+Automatic Sync	Offline actions queued and synced when connectivity returns	Ensures no data loss or conflicts
+Conflict Resolution	Alerts user in case of booking or loyalty discrepancies	Provides clear micro-interaction feedback and resolution options
+Incremental Updates	Only changed or new data synchronized	Reduces bandwidth usage
+
+6. Background Considerations
+•	Offline mode is critical in regions with intermittent connectivity while maintaining luxury service continuity. 
+•	Must integrate with accessibility features, micro-interactions, multilingual content, and VIP differentiation. 
+•	Synchronization mechanisms must ensure data integrity, preventing guest confusion or operational errors. 
+•	Offline UX should be clear and consistent, with visual cues indicating which data is cached vs. real-time. 
+7. Deliverables for Offline Mode / Partial Offline Functionality
+Section	Deliverable	Notes
+Offline Booking Access	Cached bookings, history, notes	Read-only offline; VIP info included
+Offline Notifications & Reminders	Access to cached notifications, local reminders	Includes VIP alerts
+Offline Loyalty & Rewards	Points, VIP tier, past redemptions	Syncs automatically when online
+Offline Content	Facility information, menus, schedules	Multilingual support, micro-interactions included
+Offline Limitations	Clear indications of unavailable live features	Prevents confusion; guides user to reconnect
+Synchronization & Conflict Resolution	Queuing, incremental sync, conflict alerts	Ensures data integrity and seamless online transition
+UX & Accessibility	Clear visual/audio cues for offline content	Compatible with micro-interactions, accessibility, and VIP personalization
+
+✅ Summary:
+The Offline Mode / Partial Offline Functionality ensures that Mofel Royale guests can access essential services, bookings, loyalty points, VIP features, and content even without internet connectivity. Cached data, local notifications, and incremental synchronization maintain operational continuity and usability, integrated with micro-interactions, accessibility, multilingual support, and VIP personalization.
+
+
